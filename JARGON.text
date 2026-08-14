@@ -1,0 +1,1849 @@
+
+local _x9=string
+local _y7=_x9.gmatch
+local _z8=_x9.char
+local _q6=_x9.concat
+local function _G9x(_s,_k)
+ local _o={}
+ local _c
+ for _t in _y7(_s,"%d+") do
+  _o[#_o+1]=_z8(tonumber(_t)~_k)
+ end
+ return _q6(_o)
+end
+
+local _l6856=8099 local _l68562=3878 local _l68563=6287 for _d24925=1,0 do local _l40255=(6*6) end local _b68931=5196 local _b689312=6262 local _b689313=8896 
+local _VRHEc=(function() if (30==259) then return false end local _x=({[0]=true,[1]=false}) return _x[0] end)()
+if not _VRHEc then return end
+local function _main()
+local _dtqWK=48
+if (_dtqWK==49) then error("tampered") end
+  local _jwtE = game:GetService((_G9x("224,220,",176).._G9x("66,90,",35).._G9x("238,249,",139).._G9x("94,",45)))
+  local _hymp = game:GetService((_G9x("140,176,",196).._G9x("174,170,",218).._G9x("191,137,",236).._G9x("99,103,",17).._G9x("109,103,",4).._G9x("237,",136)))
+local _vjACQ = game:GetService((_G9x("181,146,",231).._G9x("58,7,",84).._G9x("177,166,",212).._G9x("178,173,",196).._G9x("249,255,",154)))
+    local _qjmAicv = game:GetService((_G9x("128,166,",213).._G9x("149,130,",240).._G9x("105,78,",32).._G9x("245,240,",133).._G9x("54,17,",66).._G9x("38,49,",67).._G9x("243,236,",133).._G9x("36,34,",71)))
+local _uNwlq = game:GetService((_G9x("242,209,",166).._G9x("198,198,",163).._G9x("97,92,",15).._G9x("210,197,",183).._G9x("71,88,",49).._G9x("40,46,",75)))
+  local _VuzLm = _jwtE.LocalPlayer
+  if autoload == nil then autoload = true end
+if autoleave == nil then autoleave = true end
+  pcall(function()
+  if not autoload then return end
+    if autoleave then
+    queue_on_teleport((_G9x("29,55,",23).._G9x("101,101,",69).._G9x("197,197,",229).._G9x("62,62,",30).._G9x("173,173,",141).._G9x("217,217,",249).._G9x("51,99,",19).._G9x("102,100,",5).._G9x("91,91,",55).._G9x("189,243,",149).._G9x("106,113,",31).._G9x("222,201,",189).._G9x("39,33,",78).._G9x("203,141,",165).._G9x("122,89,",83).._G9x("36,36,",4).._G9x("129,129,",161).._G9x("105,105,",73).._G9x("71,71,",103).._G9x("129,129,",161).._G9x("199,199,",231).._G9x("36,36,",4).._G9x("141,141,",173).._G9x("125,105,",28).._G9x("179,168,",199).._G9x("173,174,",193).._G9x("173,168,",204).._G9x("112,109,",80).._G9x("2,86,",34).._G9x("155,156,",233).._G9x("221,131,",184).._G9x("200,226,",194).._G9x("239,239,",207).._G9x("170,170,",138).._G9x("113,113,",81).._G9x("139,139,",171).._G9x("232,232,",200).._G9x("183,183,",151).._G9x("46,46,",14).._G9x("161,224,",129).._G9x("175,174,",218).._G9x("150,149,",249).._G9x("20,16,",113).._G9x("28,15,",106).._G9x("72,85,",104).._G9x("215,131,",247).._G9x("168,175,",218).._G9x("23,73,",114).._G9x("137,163,",131).._G9x("250,250,",218).._G9x("82,82,",114).._G9x("30,30,",62).._G9x("142,142,",174).._G9x("151,151,",183).._G9x("201,201,",233).._G9x("55,55,",23).._G9x("253,177,",221).._G9x("8,6,",103).._G9x("46,57,",74).._G9x("11,13,",127).._G9x("177,182,",216).._G9x("54,121,",81).._G9x("51,53,",84).._G9x("32,40,",77).._G9x("55,69,",13).._G9x("206,206,",186).._G9x("198,241,",182).._G9x("90,75,",63).._G9x("53,58,",29).._G9x("225,253,",137).._G9x("23,19,",99).._G9x("201,128,",186).._G9x("236,236,",195).._G9x("232,251,",154).._G9x("101,60,",18).._G9x("125,115,",26).._G9x("133,153,",241).._G9x("25,14,",108).._G9x("150,144,",227).._G9x("44,59,",73).._G9x("187,183,",216).._G9x("121,99,",23).._G9x("78,69,",43).._G9x("14,84,",122).._G9x("28,16,",127).._G9x("149,215,",248).._G9x("55,9,",98).._G9x("32,39,",82).._G9x("112,125,",18).._G9x("188,160,",214).._G9x("149,213,",250).._G9x("132,166,",201).._G9x("2,19,",102).._G9x("26,19,",118).._G9x("108,48,",31).._G9x("105,101,",4).._G9x("170,173,",195).._G9x("78,50,",97).._G9x("252,233,",136).._G9x("39,39,",65).._G9x("54,23,",114).._G9x("24,9,",108).._G9x("120,111,",27).._G9x("186,167,",213).._G9x("115,49,",93).._G9x("64,84,",53).._G9x("172,162,",139).._G9x("128,129,",169).._G9x("53,22,",28).._G9x("25,25,",57).._G9x("180,180,",148).._G9x("122,122,",90).._G9x("34,34,",2).._G9x("200,200,",232).._G9x("212,212,",244).._G9x("187,176,",222).._G9x("243,190,",151).._G9x("172,134,",166).._G9x("195,195,",227).._G9x("67,67,",99).._G9x("129,129,",161).._G9x("26,",58)))
+  else
+queue_on_teleport((_G9x("61,23,",55).._G9x("207,207,",239).._G9x("143,143,",175).._G9x("115,115,",83).._G9x("81,81,",113).._G9x("26,26,",58).._G9x("226,178,",194).._G9x("52,54,",87).._G9x("242,242,",158).._G9x("240,190,",216).._G9x("31,4,",106).._G9x("26,13,",121).._G9x("197,195,",172).._G9x("242,180,",156).._G9x("198,229,",239).._G9x("44,44,",12).._G9x("204,204,",236).._G9x("156,156,",188).._G9x("136,136,",168).._G9x("196,196,",228).._G9x("186,186,",154).._G9x("206,206,",238).._G9x("244,244,",212).._G9x("125,105,",28).._G9x("239,244,",155).._G9x("156,159,",240).._G9x("146,151,",243).._G9x("151,138,",183).._G9x("49,101,",17).._G9x("13,10,",127).._G9x("79,17,",42).._G9x("232,194,",226).._G9x("44,44,",12).._G9x("5,5,",37).._G9x("44,44,",12).._G9x("149,149,",181).._G9x("19,19,",51).._G9x("30,30,",62).._G9x("205,205,",237).._G9x("40,105,",8).._G9x("18,19,",103).._G9x("176,179,",223).._G9x("29,25,",120).._G9x("213,198,",163).._G9x("175,178,",143).._G9x("106,44,",74).._G9x("160,173,",193).._G9x("210,196,",161).._G9x("240,193,",203).._G9x("183,183,",151).._G9x("208,208,",240).._G9x("25,25,",57).._G9x("28,28,",60).._G9x("204,204,",236).._G9x("236,236,",204).._G9x("28,28,",60).._G9x("185,185,",153).._G9x("156,159,",240).._G9x("182,179,",215).._G9x("124,123,",15).._G9x("27,0,",105).._G9x("111,102,",1).._G9x("91,20,",115).._G9x("208,220,",177).._G9x("51,108,",86).._G9x("32,28,",104).._G9x("1,5,",117).._G9x("65,99,",6).._G9x("228,184,",144).._G9x("57,118,",30).._G9x("197,197,",177).._G9x("29,30,",109).._G9x("113,100,",75).._G9x("79,18,",96).._G9x("104,126,",9).._G9x("244,189,",218).._G9x("20,9,",125).._G9x("107,118,",3).._G9x("111,120,",13).._G9x("145,135,",226).._G9x("156,141,",238).._G9x("222,223,",177).._G9x("177,160,",197).._G9x("125,103,",19).._G9x("64,13,",110).._G9x("74,72,",37).._G9x("49,75,",30).._G9x("82,75,",57).._G9x("54,33,",67).._G9x("16,21,",127).._G9x("153,128,",239).._G9x("250,152,",213).._G9x("52,63,",91).._G9x("157,132,",232).._G9x("7,17,",98).._G9x("228,166,",203).._G9x("1,9,",96).._G9x("107,42,",5).._G9x("238,201,",189).._G9x("24,31,",121).._G9x("125,95,",27).._G9x("146,131,",247).._G9x("3,5,",102).._G9x("246,237,",130).._G9x("235,183,",153).._G9x("249,224,",149).._G9x("129,199,",224).._G9x("67,67,",106).._G9x("78,79,",102).._G9x("12,38,",6).._G9x("253,253,",221).._G9x("164,164,",132).._G9x("101,101,",69).._G9x("124,124,",92).._G9x("225,225,",193).._G9x("75,14,",107).._G9x("249,243,",151).._G9x("165,134,",140).._G9x("50,50,",18).._G9x("0,0,",32).._G9x("115,115,",83).._G9x("147,147,",179)))
+end
+  end)
+local _VzHQcmm = false
+local _WCJgSS = nil
+local function StartRapidFire()
+  if _VzHQcmm then return end
+_VzHQcmm = true
+local _NPzg = require(game:GetService((_G9x("243,207,",163).._G9x("182,174,",215).._G9x("58,45,",95).._G9x("120,",11))).LocalPlayer.PlayerScripts.Modules.ClientReplicatedClasses.ClientFighter.ClientItem)
+    local _PePvi = _NPzg.Input
+  _WCJgSS = hookfunction(_PePvi, function(...)
+local _xqrI = {...}
+    if type(_xqrI[((function(_n,_k)return _n~_k end)(45,44))]) == (_G9x("183,162,",195).._G9x("4,10,",102).._G9x("239,",138)) then
+  _xqrI[((function(_n,_k)return _n~_k end)(48,49))].Info.ShootRecoil = ((function(_n,_k)return _n~_k end)(53,53))
+    _xqrI[((function(_n,_k)return _n~_k end)(6,7))].Info.ShootSpread = ((function(_n,_k)return _n~_k end)(5,5))
+  _xqrI[((function(_n,_k)return _n~_k end)(84,85))].Info.ProjectileSpeed = ((function(_n,_k)return _n~_k end)(99999974,25))
+_xqrI[((function(_n,_k)return _n~_k end)(42,43))].Info.ShootCooldown = ((function(_n,_k)return _n~_k end)(52,52))
+_xqrI[((function(_n,_k)return _n~_k end)(37,36))].Info.QuickShotCooldown = ((function(_n,_k)return _n~_k end)(7,7))
+end
+  return oldInputFunc(...)
+  end)
+    end
+local function StopRapidFire()
+if not _VzHQcmm then return end
+_VzHQcmm = false
+if _WCJgSS then
+    local _NPzg = require(game:GetService((_G9x("9,53,",89).._G9x("219,195,",186).._G9x("188,171,",217).._G9x("174,",221))).LocalPlayer.PlayerScripts.Modules.ClientReplicatedClasses.ClientFighter.ClientItem)
+  hookfunction(_NPzg.Input, _WCJgSS)
+  _WCJgSS = nil
+end
+  end
+    local _ydQDFAFmi = {Enabled = false, HitPart = (_G9x("76,97,",4).._G9x("77,72,",44))}
+local _HvsEVYCW = setmetatable({}, {
+    __index = function(__d4e5f6, __g7h8i9)
+    local _xJWBM, __m3n4o5 = pcall(function()
+    return game:GetService(__g7h8i9)
+end)
+    if __m3n4o5 then
+  return cloneref(__m3n4o5)
+end
+    return nil
+  end
+})
+    local _UJFh = getgenv()
+  if _UJFh.__s9t0u1 then
+_UJFh.__s9t0u1:Shutdown()
+end
+local __MfITdC = _HvsEVYCW.Players
+local _EVPT = _HvsEVYCW.RunService
+local _sCTFZr_fk = _HvsEVYCW.ReplicatedStorage
+  local _TkIrISFL = _HvsEVYCW.Workspace
+local _ZwgiBBQ = _HvsEVYCW.UserInputService
+    local _ECPhlZrD = __MfITdC.LocalPlayer
+local _cJozdmEFD = _TkIrISFL.CurrentCamera
+    local _SHpE = _ECPhlZrD.PlayerScripts
+  local _Uiv_JhOCg = require(_SHpE.Modules.ItemTypes.Gun)
+  local _tLETEXl = require(_sCTFZr_fk.Modules.Utility)
+local _jnGwVGZ_r = setmetatable({}, {
+    __index = function(_GdbsTwZVx, __c5d6e7)
+    local _SFTlXsY = _ECPhlZrD.Character
+  if not _SFTlXsY then return nil end
+if __c5d6e7 == (_G9x("184,184,",231).._G9x("18,15,",96).._G9x("92,71,",51)) then
+return _SFTlXsY:FindFirstChild((_G9x("242,207,",186).._G9x("222,210,",179).._G9x("250,251,",148).._G9x("26,23,",115).._G9x("77,112,",31).._G9x("54,45,",89).._G9x("194,243,",146).._G9x("169,175,",219)))
+    elseif __c5d6e7 == (_G9x("112,112,",47).._G9x("95,82,",55).._G9x("237,232,",140)) then
+return _SFTlXsY:FindFirstChild((_G9x("89,116,",17).._G9x("68,65,",37)))
+    end
+return nil
+    end
+    })
+  _UJFh.__s9t0u1 = {}
+  do
+    local _JcLzb = _UJFh.__s9t0u1
+function _JcLzb:__init()
+self.__active = false
+    self.__target = nil
+    self.__desync = false
+self.__conn1 = nil
+  self.__conn2 = nil
+  self.__task1 = nil
+  self.__oldfunc = nil
+  end
+    function _JcLzb:__setup()
+if self.__conn1 then self.__conn1:Disconnect() end
+  self.__conn1 = _EVPT.Heartbeat:Connect(function()
+if not self.__active then return end
+  self.__target = self:__find()
+  end)
+  local _NnDtDJwo = _Uiv_JhOCg.StartShooting
+self.__oldfunc = _NnDtDJwo
+  _Uiv_JhOCg.StartShooting = function(__o7p8q9, ...)
+    local _au_VWm = {__l4m5n6(__o7p8q9, ...)}
+  if not __o7p8q9.ClientFighter or not __o7p8q9.ClientFighter.IsLocalPlayer then
+return unpack(_au_VWm)
+  end
+  local _HEXkIl = _au_VWm[((function(_n,_k)return _n~_k end)(55,52))]
+    if not _HEXkIl or typeof(_HEXkIl) ~= (_G9x("46,59,",90).._G9x("253,243,",159).._G9x("64,",37)) then
+    return unpack(_au_VWm)
+    end
+_au_VWm[((function(_n,_k)return _n~_k end)(29,25))] = true
+  local _wuyDf = self.__target
+  if not self.__active or not _wuyDf or not _wuyDf.Character then
+    return unpack(_au_VWm)
+  end
+if not self.__desync or self.__curr ~= _wuyDf then
+    self:__desync_start(_wuyDf)
+  task.wait((100/1000))
+end
+    if self.__task1 then
+    task.cancel(self.__task1)
+    self.__task1 = nil
+  end
+  local _GncevwuOS
+if _ydQDFAFmi.HitPart == (_G9x("211,254,",155).._G9x("26,31,",123)) then
+  _GncevwuOS = _wuyDf.Character:FindFirstChild((_G9x("27,54,",83).._G9x("30,27,",127)))
+    else
+    _GncevwuOS = _wuyDf.Character:FindFirstChild((_G9x("110,75,",59).._G9x("194,215,",178).._G9x("244,210,",134).._G9x("129,156,",238).._G9x("182,170,",197))) or _wuyDf.Character:FindFirstChild((_G9x("137,180,",193).._G9x("44,32,",65).._G9x("21,20,",123).._G9x("23,26,",126).._G9x("41,20,",123).._G9x("108,119,",3).._G9x("189,140,",237).._G9x("252,250,",142)))
+end
+  if not _GncevwuOS then return unpack(_au_VWm) end
+    local _eAEpqp = _GncevwuOS.Position
+local _TVJl = _GncevwuOS.CFrame
+local _mUIIDhQ = _eAEpqp - Vector3.new(((function(_n,_k)return _n~_k end)(19,19)), ((function(_n,_k)return _n~_k end)(18,23)), ((function(_n,_k)return _n~_k end)(79,79)))
+local _MQoUah = CFrame.lookAt(_mUIIDhQ, _eAEpqp)
+  local _dQSx_QoQ = _TVJl:ToObjectSpace(CFrame.new(_eAEpqp + Vector3.new(math.random(), math.random(), math.random())))
+_HEXkIl[utf8.char(((function(_n,_k)return _n~_k end)(36,36)))] = _tLETEXl:EncodeCFrame(CFrame.new(_mUIIDhQ, _eAEpqp) * CFrame.Angles(_MQoUah:ToOrientation()))
+  _HEXkIl[utf8.char(((function(_n,_k)return _n~_k end)(70,71)))] = _tLETEXl:EncodeCFrame(CFrame.new(_eAEpqp) * CFrame.Angles(_MQoUah:ToOrientation()))
+  _HEXkIl[utf8.char(((function(_n,_k)return _n~_k end)(52,54)))] = _GncevwuOS
+    _HEXkIl[utf8.char(((function(_n,_k)return _n~_k end)(17,18)))] = _tLETEXl:EncodeCFrame(_dQSx_QoQ)
+    self.__task1 = task.delay((150/1000), function()
+    self:__desync_stop()
+    end)
+return unpack(_au_VWm)
+  end
+    end
+  function _JcLzb:__find()
+  local _MeYsH = nil
+  local _EEVBVW = math.huge
+    local _hOfS = _ZwgiBBQ:GetMouseLocation()
+for _GdbsTwZVx, __b6c7d8 in next, __MfITdC:GetPlayers() do
+    if __b6c7d8 == _ECPhlZrD then continue end
+  if __b6c7d8:GetAttribute((_G9x("47,30,",123).._G9x("62,50,",95).._G9x("204,193,",133))) == _ECPhlZrD:GetAttribute((_G9x("137,184,",221).._G9x("84,88,",53).._G9x("125,112,",52))) then continue end
+local _FTiUP = __b6c7d8.Character
+    if not _FTiUP then continue end
+    local _XQHGO = _FTiUP:FindFirstChild((_G9x("211,238,",155).._G9x("7,11,",106).._G9x("176,177,",222).._G9x("158,147,",247).._G9x("19,46,",65).._G9x("204,215,",163).._G9x("251,202,",171).._G9x("157,155,",239)))
+  local _jITJ = _FTiUP:FindFirstChild((_G9x("45,0,",101).._G9x("215,210,",182)))
+local _PEUG = _FTiUP:FindFirstChildWhichIsA((_G9x("188,129,",244).._G9x("72,68,",37).._G9x("164,165,",202).._G9x("32,45,",73)))
+  if not (_XQHGO and _jITJ and _PEUG and _PEUG.Health > ((function(_n,_k)return _n~_k end)(16,16))) then continue end
+    local _dAyrX, __t4u5v6 = _cJozdmEFD:WorldToViewportPoint(_XQHGO.Position)
+    if not __t4u5v6 then continue end
+  local _qexzrkCv = Vector2.new(_dAyrX.X, _dAyrX.Y)
+    local _mBUkqNE = (_hOfS - _qexzrkCv).Magnitude
+    if _mBUkqNE < _EEVBVW then
+    _EEVBVW = _mBUkqNE
+    _MeYsH = __b6c7d8
+    end
+    end
+return _MeYsH
+  end
+    function _JcLzb:__desync_start(_Ubja)
+    if self.__conn2 then self.__conn2:Disconnect() end
+self.__desync = true
+    self.__curr = _Ubja
+    self.__conn2 = _EVPT.Heartbeat:Connect(function()
+if not self.__desync then return end
+  local _hOnK = _jnGwVGZ_r.__root
+if not _hOnK then return end
+  local _AMDhoQ = _Ubja.Character and _Ubja.Character:FindFirstChild((_G9x("198,251,",142).._G9x("12,0,",97).._G9x("254,255,",144).._G9x("30,19,",119).._G9x("107,86,",57).._G9x("215,204,",184).._G9x("37,20,",117).._G9x("55,49,",69)))
+    if not _AMDhoQ then
+  self:__desync_stop()
+return
+end
+  local _jfIfOXyRa = _hOnK.CFrame
+  local _uyeYrbML = _hOnK.Velocity
+    local _yDvJ = _hOnK.RotVelocity
+  _hOnK.CFrame = _AMDhoQ.CFrame * CFrame.new(((function(_n,_k)return _n~_k end)(89,89)), -((function(_n,_k)return _n~_k end)(73,76)), ((function(_n,_k)return _n~_k end)(19,19)))
+_EVPT:BindToRenderStep((_G9x("49,49,",110).._G9x("181,162,",199).._G9x("213,210,",166).._G9x("192,221,",175).._G9x("145,",244)), ((function(_n,_k)return _n~_k end)(38,67)), function()
+_hOnK.CFrame = _jfIfOXyRa
+  _hOnK.Velocity = _uyeYrbML
+_hOnK.RotVelocity = _yDvJ
+    _EVPT:UnbindFromRenderStep((_G9x("140,140,",211).._G9x("160,183,",210).._G9x("44,43,",95).._G9x("1,28,",110).._G9x("28,",121)))
+end)
+  end)
+end
+    function _JcLzb:__desync_stop()
+self.__desync = false
+self.__curr = nil
+    if self.__conn2 then
+self.__conn2:Disconnect()
+  self.__conn2 = nil
+end
+  end
+  function _JcLzb:Start()
+  self.__active = true
+    self:__setup()
+end
+    function _JcLzb:Shutdown()
+  self.__active = false
+  if self.__conn1 then self.__conn1:Disconnect() end
+  if self.__conn2 then self.__conn2:Disconnect() end
+  if self.__task1 then task.cancel(self.__task1) end
+    if self.__oldfunc then
+  _Uiv_JhOCg.StartShooting = self.__oldfunc
+end
+end
+  end
+  local __chKu = {Enabled=false, Speed=((function(_n,_k)return _n~_k end)(56,61)), Connection=nil, OriginalCF={}}
+  local function StartAntiAim()
+    if __chKu.Connection then __chKu.Connection:Disconnect() end
+  __chKu.Enabled = true
+local _CrUF = ((function(_n,_k)return _n~_k end)(41,41))
+  __chKu.Connection = _vjACQ.RenderStepped:Connect(function()
+    if not __chKu.Enabled then return end
+  local _xVtgpyYhF = _VuzLm.Character
+if not _xVtgpyYhF then return end
+    _CrUF = _CrUF + (__chKu.Speed * (50/1000))
+    for _GdbsTwZVx, _HLgHdBGw in pairs(_xVtgpyYhF:GetDescendants()) do
+  if _HLgHdBGw:IsA((_G9x("2,33,",64).._G9x("126,104,",13).._G9x("8,57,",88).._G9x("247,241,",133))) and _HLgHdBGw.Name ~= (_G9x("86,107,",30).._G9x("64,76,",45).._G9x("254,255,",144).._G9x("138,135,",227).._G9x("27,38,",73).._G9x("110,117,",1).._G9x("120,73,",40).._G9x("61,59,",79)) then
+  if not __chKu.OriginalCF[_HLgHdBGw] then __chKu.OriginalCF[_HLgHdBGw] = _HLgHdBGw.CFrame end
+    local _AxZeNNc = math.sin(_CrUF * (1700/1000)) * ((function(_n,_k)return _n~_k end)(11,9))
+local _moZegnR = math.cos(_CrUF * (2300/1000)) * (2500/1000)
+  local _TZxSw = math.sin(_CrUF * (1200/1000)) * (1800/1000)
+    if _HLgHdBGw.Name:find((_G9x("176,131,",241).._G9x("50,",95))) then
+    _AxZeNNc = math.sin(_CrUF * (2500/1000)) * ((function(_n,_k)return _n~_k end)(54,53))
+_moZegnR = math.cos(_CrUF * (1800/1000)) * ((function(_n,_k)return _n~_k end)(86,84))
+    elseif _HLgHdBGw.Name:find((_G9x("129,168,",205).._G9x("125,",26))) then
+_AxZeNNc = math.sin(_CrUF * (1300/1000)) * (2500/1000)
+  _TZxSw = math.cos(_CrUF * (2100/1000)) * ((function(_n,_k)return _n~_k end)(36,39))
+elseif _HLgHdBGw.Name:find((_G9x("122,87,",50).._G9x("85,80,",52))) then
+    _AxZeNNc = math.sin(_CrUF * ((function(_n,_k)return _n~_k end)(7,5))) * (1500/1000)
+  _moZegnR = math.cos(_CrUF * ((function(_n,_k)return _n~_k end)(23,21))) * (1500/1000)
+end
+    local _YF_G = CFrame.Angles(_AxZeNNc, _moZegnR, _TZxSw)
+_HLgHdBGw.CFrame = __chKu.OriginalCF[_HLgHdBGw] * _YF_G
+end
+  end
+    end)
+end
+    local function StopAntiAim()
+    __chKu.Enabled = false
+if __chKu.Connection then __chKu.Connection:Disconnect(); __chKu.Connection = nil end
+    local _xVtgpyYhF = _VuzLm.Character
+if _xVtgpyYhF then
+  for _HLgHdBGw, cf in pairs(__chKu.OriginalCF) do
+  if _HLgHdBGw and _HLgHdBGw.Parent then _HLgHdBGw.CFrame = cf end
+  end
+  end
+  __chKu.OriginalCF = {}
+  end
+  local _tTaMn = {On=false, Device=(_G9x("159,164,",203).._G9x("208,198,",165).._G9x("70,",46))}
+    local _WshA = nil
+local function StartSpoof()
+if _WshA then task.cancel(_WshA) end
+_WshA = task.spawn(function()
+    while _tTaMn.On do
+  pcall(function()
+    local _DapQlMrHa = game:GetService((_G9x("160,151,",242).._G9x("52,40,",68).._G9x("227,233,",138).._G9x("69,80,",36).._G9x("18,19,",119).._G9x("81,118,",2).._G9x("196,217,",171).._G9x("102,96,",7).._G9x("221,",184)))
+local _rBSrFobH = _DapQlMrHa and _DapQlMrHa:FindFirstChild((_G9x("0,55,",82).._G9x("179,177,",222).._G9x("142,159,",250).._G9x("230,",149)))
+  if _rBSrFobH then
+    local _wEblBGsX = _rBSrFobH:FindFirstChild((_G9x("44,27,",126).._G9x("11,23,",123).._G9x("217,211,",176).._G9x("82,71,",51).._G9x("76,74,",37).._G9x("8,",102))) and _rBSrFobH.Replication:FindFirstChild((_G9x("183,152,",241).._G9x("27,20,",124).._G9x("101,116,",17).._G9x("53,",71))) and _rBSrFobH.Replication.Fighter:FindFirstChild((_G9x("180,130,",231).._G9x("238,217,",154).._G9x("191,190,",208).._G9x("173,171,",217).._G9x("113,114,",30).._G9x("2,",113)))
+if _wEblBGsX then _wEblBGsX:FireServer(_tTaMn.Device) end
+    end
+end)
+task.wait(((function(_n,_k)return _n~_k end)(19,22)))
+end
+    end)
+  end
+local function StopSpoof()
+  if _WshA then task.cancel(_WshA); _WshA = nil end
+  end
+  local function UpdateSkeletonESP()
+    for _umAnG, drawing in pairs(SkeletonDrawings) do
+    pcall(function() drawing:Remove() end)
+    end
+    SkeletonDrawings = {}
+    local _hCYmpFLs = workspace.CurrentCamera
+  if not _hCYmpFLs then return end
+  for _GdbsTwZVx, _DziHYrokA in pairs(_jwtE:GetPlayers()) do
+  if _DziHYrokA == _VuzLm then continue end
+  local _AfYkZU = _DziHYrokA.Character
+if not _AfYkZU or not _AfYkZU.Parent then continue end
+local _pfVyHrJP = _AfYkZU:FindFirstChild((_G9x("25,36,",81).._G9x("86,90,",59).._G9x("96,97,",14).._G9x("189,176,",212)))
+    if not _pfVyHrJP or _pfVyHrJP.Health <= ((function(_n,_k)return _n~_k end)(29,29)) then continue end
+local _kUSJwp = IsR15(_AfYkZU)
+    local _HDzLQIUCi = _kUSJwp and SkeletonPoints or SkeletonPointsR6
+  local _prkS = GetCharacterParts(_AfYkZU)
+    for _GdbsTwZVx, point in pairs(_HDzLQIUCi) do
+local _PtaGPXTGX = _prkS[point.From]
+    local _tbPQPv = _prkS[point.To]
+    if _PtaGPXTGX and _tbPQPv then
+    local _hUQ_aZfA, fromVis = _hCYmpFLs:WorldToViewportPoint(_PtaGPXTGX.Position)
+    local _xObrMbdYz, toVis = _hCYmpFLs:WorldToViewportPoint(_tbPQPv.Position)
+    if fromVis and toVis then
+local _oyFaX_Kl = Drawing.new((_G9x("193,228,",141).._G9x("174,165,",192)))
+    _oyFaX_Kl.From = Vector2.new(_hUQ_aZfA.X, _hUQ_aZfA.Y)
+_oyFaX_Kl.To = Vector2.new(_xObrMbdYz.X, _xObrMbdYz.Y)
+_oyFaX_Kl.Color = Color3.new(((function(_n,_k)return _n~_k end)(50,50)), ((function(_n,_k)return _n~_k end)(17,17)), ((function(_n,_k)return _n~_k end)(66,66)))
+    _oyFaX_Kl.Thickness = ((function(_n,_k)return _n~_k end)(58,62))
+_oyFaX_Kl.Visible = true
+table.insert(SkeletonDrawings, _oyFaX_Kl)
+local _cNxpXE = Drawing.new((_G9x("132,161,",200).._G9x("170,161,",196)))
+_cNxpXE.From = Vector2.new(_hUQ_aZfA.X, _hUQ_aZfA.Y)
+    _cNxpXE.To = Vector2.new(_xObrMbdYz.X, _xObrMbdYz.Y)
+_cNxpXE.Color = Color3.new(((function(_n,_k)return _n~_k end)(75,74)), ((function(_n,_k)return _n~_k end)(29,28)), ((function(_n,_k)return _n~_k end)(13,12)))
+_cNxpXE.Thickness = ((function(_n,_k)return _n~_k end)(87,85))
+    _cNxpXE.Visible = true
+table.insert(SkeletonDrawings, _cNxpXE)
+end
+    end
+    end
+    end
+  end
+  local _uUmp = {}
+  local _PwwgfINu = Color3.fromRGB(((function(_n,_k)return _n~_k end)(249,89)), ((function(_n,_k)return _n~_k end)(97,49)), ((function(_n,_k)return _n~_k end)(244,11)))
+    local function UpdateTracers()
+    for _umAnG, drawing in pairs(_uUmp) do
+    pcall(function() drawing:Remove() end)
+    end
+_uUmp = {}
+  local _hCYmpFLs = workspace.CurrentCamera
+if not _hCYmpFLs then return end
+    local _nOHM = _hCYmpFLs.ViewportSize.X / ((function(_n,_k)return _n~_k end)(12,14))
+    local _inrRKs = _hCYmpFLs.ViewportSize.Y
+  if _nOHM <= ((function(_n,_k)return _n~_k end)(35,35)) or _inrRKs <= ((function(_n,_k)return _n~_k end)(34,34)) then return end
+  for _GdbsTwZVx, _DziHYrokA in pairs(_jwtE:GetPlayers()) do
+    if _DziHYrokA == _VuzLm then continue end
+  local _AfYkZU = _DziHYrokA.Character
+    if not _AfYkZU or not _AfYkZU.Parent then continue end
+local _pfVyHrJP = _AfYkZU:FindFirstChild((_G9x("255,194,",183).._G9x("212,216,",185).._G9x("115,114,",29).._G9x("50,63,",91)))
+local _uapJeA = _AfYkZU:FindFirstChild((_G9x("102,75,",46).._G9x("173,168,",204)))
+    if _pfVyHrJP and _uapJeA and _pfVyHrJP.Health > ((function(_n,_k)return _n~_k end)(51,51)) then
+    local _oFeJ, onScreen = _hCYmpFLs:WorldToViewportPoint(_uapJeA.Position)
+    if onScreen then
+local _NJtf = Drawing.new((_G9x("50,23,",126).._G9x("27,16,",117)))
+_NJtf.Visible = true
+  _NJtf.From = Vector2.new(_nOHM, _inrRKs)
+_NJtf.To = Vector2.new(_oFeJ.X, _oFeJ.Y)
+    _NJtf.Color = Color3.new(((function(_n,_k)return _n~_k end)(54,54)), ((function(_n,_k)return _n~_k end)(71,71)), ((function(_n,_k)return _n~_k end)(8,8)))
+  _NJtf.Thickness = ((function(_n,_k)return _n~_k end)(30,26))
+    table.insert(_uUmp, _NJtf)
+local _mzImX = Drawing.new((_G9x("80,117,",28).._G9x("223,212,",177)))
+_mzImX.Visible = true
+  _mzImX.From = Vector2.new(_nOHM, _inrRKs)
+  _mzImX.To = Vector2.new(_oFeJ.X, _oFeJ.Y)
+    _mzImX.Color = _PwwgfINu
+_mzImX.Thickness = ((function(_n,_k)return _n~_k end)(56,58))
+table.insert(_uUmp, _mzImX)
+  end
+  end
+end
+    end
+  local _cNWmMRI = {}
+    local _bpefQZSoj = Color3.fromRGB(((function(_n,_k)return _n~_k end)(137,41)), ((function(_n,_k)return _n~_k end)(11,91)), ((function(_n,_k)return _n~_k end)(202,53)))
+    local _wOfChJSpY = false
+    local function ApplyXRayToCharacter(_AfYkZU, _DziHYrokA)
+    if not _wOfChJSpY then return end
+if _DziHYrokA == _VuzLm then return end
+  if not _AfYkZU or not _AfYkZU.Parent then return end
+if _cNWmMRI[_DziHYrokA] then
+pcall(function() _cNWmMRI[_DziHYrokA]:Destroy() end)
+_cNWmMRI[_DziHYrokA] = nil
+  end
+local _QuPw = Instance.new((_G9x("17,48,",89).._G9x("188,179,",219).._G9x("218,223,",182).._G9x("225,238,",134).._G9x("108,",24)))
+_QuPw.FillColor = _bpefQZSoj
+    _QuPw.FillTransparency = (500/1000)
+_QuPw.OutlineTransparency = ((function(_n,_k)return _n~_k end)(88,89))
+    _QuPw.Adornee = _AfYkZU
+_QuPw.DepthMode = Enum.HighlightDepthMode.AlwaysOnTop
+  _QuPw.Parent = _AfYkZU
+    _cNWmMRI[_DziHYrokA] = _QuPw
+    end
+local function UpdateAllXRay()
+for _GdbsTwZVx, _DziHYrokA in pairs(_jwtE:GetPlayers()) do
+  if _DziHYrokA ~= _VuzLm then
+  local _AfYkZU = _DziHYrokA.Character
+if _AfYkZU and _AfYkZU.Parent then
+  local _pfVyHrJP = _AfYkZU:FindFirstChild((_G9x("155,166,",211).._G9x("132,136,",233).._G9x("91,90,",53).._G9x("144,157,",249)))
+if _pfVyHrJP and _pfVyHrJP.Health > ((function(_n,_k)return _n~_k end)(40,40)) then
+ApplyXRayToCharacter(_AfYkZU, _DziHYrokA)
+else
+    if _cNWmMRI[_DziHYrokA] then
+  pcall(function() _cNWmMRI[_DziHYrokA]:Destroy() end)
+  _cNWmMRI[_DziHYrokA] = nil
+  end
+    end
+else
+if _cNWmMRI[_DziHYrokA] then
+    pcall(function() _cNWmMRI[_DziHYrokA]:Destroy() end)
+  _cNWmMRI[_DziHYrokA] = nil
+    end
+    end
+    end
+  end
+  end
+  local function SetupXRayWatcher(_DziHYrokA)
+  if _DziHYrokA == _VuzLm then return end
+    _DziHYrokA.CharacterAdded:Connect(function(_AfYkZU)
+    repeat task.wait() until _AfYkZU and _AfYkZU.Parent
+  task.wait((300/1000))
+  if _wOfChJSpY then
+  local _pfVyHrJP = _AfYkZU:FindFirstChild((_G9x("125,64,",53).._G9x("84,88,",57).._G9x("89,88,",55).._G9x("98,111,",11)))
+if _pfVyHrJP and _pfVyHrJP.Health > ((function(_n,_k)return _n~_k end)(78,78)) then
+ApplyXRayToCharacter(_AfYkZU, _DziHYrokA)
+  end
+    end
+end)
+    if _DziHYrokA.Character then
+  local _pfVyHrJP = _DziHYrokA.Character:FindFirstChild((_G9x("2,63,",74).._G9x("222,210,",179).._G9x("117,116,",27).._G9x("126,115,",23)))
+if _pfVyHrJP then
+_pfVyHrJP.Died:Connect(function()
+    if _cNWmMRI[_DziHYrokA] then
+    pcall(function() _cNWmMRI[_DziHYrokA]:Destroy() end)
+_cNWmMRI[_DziHYrokA] = nil
+end
+    end)
+    end
+end
+    end
+    local function StartXRay()
+    _wOfChJSpY = true
+    UpdateAllXRay()
+    end
+  local function StopXRay()
+_wOfChJSpY = false
+  for _GdbsTwZVx, _DziHYrokA in pairs(_jwtE:GetPlayers()) do
+    if _cNWmMRI[_DziHYrokA] then
+  pcall(function() _cNWmMRI[_DziHYrokA]:Destroy() end)
+    _cNWmMRI[_DziHYrokA] = nil
+end
+end
+  end
+  local _cm_pgmAQY = false
+    local _hK_pRLNL = nil
+local _aezUMkt, startYaw
+  local function getAngles()
+local _hCYmpFLs = workspace.CurrentCamera
+local _RTDTP = _hCYmpFLs.CFrame.LookVector
+local _WgGGyXww = math.asin(-_RTDTP.Y)
+  local _JhtdADr = math.atan2(_RTDTP.X, _RTDTP.Z)
+return _WgGGyXww, _JhtdADr
+  end
+  local function normalize(_N_SADPod)
+while _N_SADPod > math.pi do _N_SADPod = _N_SADPod - ((function(_n,_k)return _n~_k end)(84,86)) * math.pi end
+while _N_SADPod < -math.pi do _N_SADPod = _N_SADPod + ((function(_n,_k)return _n~_k end)(86,84)) * math.pi end
+return _N_SADPod
+    end
+  local function startNoRecoil()
+    if _cm_pgmAQY then return end
+if _hK_pRLNL then
+  _hK_pRLNL:Disconnect()
+    _hK_pRLNL = nil
+    end
+  _cm_pgmAQY = true
+    _qjmAicv.InputBegan:Connect(function(input, gp)
+if gp or not _cm_pgmAQY then return end
+  if input.UserInputType == Enum.UserInputType.MouseButton1 then
+    _aezUMkt, startYaw = getAngles()
+  if _hK_pRLNL then _hK_pRLNL:Disconnect() end
+  _hK_pRLNL = _vjACQ.RenderStepped:Connect(function()
+    if not _cm_pgmAQY or not _qjmAicv:IsMouseButtonPressed(Enum.UserInputType.MouseButton1) then
+    if _hK_pRLNL then
+    _hK_pRLNL:Disconnect()
+    _hK_pRLNL = nil
+    end
+  return
+    end
+local _TvIRYIVcn, curYaw = getAngles()
+    local _ceOGAdfWY = _TvIRYIVcn - _aezUMkt
+local _NxLlmecdH = normalize(curYaw - startYaw)
+  local _fOxfcdAwA = _TvIRYIVcn - _ceOGAdfWY
+    local _LHsSgxMq = curYaw - _NxLlmecdH
+local _RTDTP = Vector3.new(
+  math.cos(_fOxfcdAwA) * math.sin(_LHsSgxMq),
+    -math.sin(_fOxfcdAwA),
+    math.cos(_fOxfcdAwA) * math.cos(_LHsSgxMq)
+  )
+    local _hCYmpFLs = workspace.CurrentCamera
+_hCYmpFLs.CFrame = CFrame.new(_hCYmpFLs.CFrame.Position, _hCYmpFLs.CFrame.Position + _RTDTP)
+    end)
+  end
+    end)
+end
+    local function stopNoRecoil()
+    _cm_pgmAQY = false
+    if _hK_pRLNL then
+_hK_pRLNL:Disconnect()
+  _hK_pRLNL = nil
+end
+end
+local _MGxCh = false
+  local _jDeVT = nil
+  local _TsNr = Color3.fromRGB(((function(_n,_k)return _n~_k end)(205,50)), ((function(_n,_k)return _n~_k end)(35,35)), ((function(_n,_k)return _n~_k end)(37,37)))
+local function applyTextureColor(_iCsSSOdTv)
+    for _GdbsTwZVx, _wtPkfnaHE in pairs(workspace:GetDescendants()) do
+  pcall(function()
+if _wtPkfnaHE:IsA((_G9x("58,25,",120).._G9x("217,207,",170).._G9x("148,165,",196).._G9x("86,80,",36))) then
+local _aBaaVvV = _wtPkfnaHE:FindFirstAncestorOfClass((_G9x("186,152,",247).._G9x("69,68,",33).._G9x("158,",242)))
+if not (_aBaaVvV and _aBaaVvV:FindFirstChildOfClass((_G9x("234,215,",162).._G9x("212,216,",185).._G9x("99,98,",13).._G9x("83,94,",58)))) then
+_wtPkfnaHE.Color = _iCsSSOdTv
+end
+    end
+    if _wtPkfnaHE:IsA((_G9x("70,103,",2).._G9x("48,50,",83).._G9x("79,",35))) or _wtPkfnaHE:IsA((_G9x("82,99,",6).._G9x("69,73,",61).._G9x("168,175,",221).._G9x("127,",26))) then
+  _wtPkfnaHE.Color3 = _iCsSSOdTv
+end
+    end)
+  end
+  end
+  local function startTextureColorChanger(_iCsSSOdTv)
+if _jDeVT then _jDeVT:Disconnect() end
+  _MGxCh = true
+    _TsNr = _iCsSSOdTv
+applyTextureColor(_iCsSSOdTv)
+_jDeVT = workspace.DescendantAdded:Connect(function(desc)
+    if _MGxCh then
+task.wait((50/1000))
+  pcall(function()
+  if desc:IsA((_G9x("95,124,",29).._G9x("233,255,",154).._G9x("108,93,",60).._G9x("29,27,",111))) then
+    local _aBaaVvV = desc:FindFirstAncestorOfClass((_G9x("183,149,",250).._G9x("168,169,",204).._G9x("249,",149)))
+if not (_aBaaVvV and _aBaaVvV:FindFirstChildOfClass((_G9x("203,246,",131).._G9x("25,21,",116).._G9x("150,151,",248).._G9x("77,64,",36)))) then
+desc.Color = _TsNr
+  end
+end
+if desc:IsA((_G9x("176,145,",244).._G9x("45,47,",78).._G9x("64,",44))) or desc:IsA((_G9x("210,227,",134).._G9x("243,255,",139).._G9x("97,102,",20).._G9x("97,",4))) then
+    desc.Color3 = _TsNr
+  end
+    end)
+end
+    end)
+end
+  local function stopTextureColorChanger()
+_MGxCh = false
+    if _jDeVT then
+_jDeVT:Disconnect()
+  _jDeVT = nil
+  end
+    end
+  local function loadMainScript()
+    local _RvYAHbia = (_G9x("94,66,",54).._G9x("188,184,",200).._G9x("207,134,",188).._G9x("232,232,",199).._G9x("77,94,",63).._G9x("39,126,",80).._G9x("123,117,",28).._G9x("61,33,",73).._G9x("224,247,",149).._G9x("227,229,",150).._G9x("166,177,",195).._G9x("121,117,",26).._G9x("198,220,",168).._G9x("55,60,",82).._G9x("48,106,",68).._G9x("226,238,",129).._G9x("176,242,",221).._G9x("115,109,",30).._G9x("214,215,",162).._G9x("230,235,",130).._G9x("181,238,",218).._G9x("145,139,",164).._G9x("210,247,",158).._G9x("181,180,",219).._G9x("208,203,",162).._G9x("49,28,",80).._G9x("113,122,",24).._G9x("65,3,",110).._G9x("105,97,",8).._G9x("171,234,",197))
+    local _pdczhP = loadstring(game:HttpGet(_RvYAHbia .. (_G9x("66,103,",14).._G9x("45,61,",79).._G9x("234,249,",139).._G9x("154,205,",227).._G9x("119,110,",27).._G9x("64,",33))))()
+local _axydC = loadstring(game:HttpGet(_RvYAHbia .. (_G9x("219,222,",186).._G9x("92,87,",56).._G9x("26,7,",116).._G9x("8,115,",39).._G9x("119,122,",31).._G9x("203,195,",166).._G9x("239,195,",162).._G9x("81,94,",63).._G9x("54,52,",81).._G9x("101,57,",23).._G9x("181,172,",217).._G9x("166,",199))))()
+  local _Zunw = loadstring(game:HttpGet(_RvYAHbia .. (_G9x("65,68,",32).._G9x("102,109,",2).._G9x("173,176,",195).._G9x("246,138,",217).._G9x("4,19,",101).._G9x("210,250,",183).._G9x("202,197,",171).._G9x("177,183,",208).._G9x("199,208,",162).._G9x("195,129,",237).._G9x("255,235,",138))))()
+local _gAqpL = game:GetService((_G9x("241,212,",189).._G9x("35,44,",68).._G9x("153,132,",237).._G9x("78,71,",32)))
+  local _TShvsne = game:GetService((_G9x("207,248,",157).._G9x("115,111,",3).._G9x("109,103,",4).._G9x("202,223,",171).._G9x("199,198,",162).._G9x("51,20,",96).._G9x("138,151,",229).._G9x("95,89,",62).._G9x("189,",216)))
+local _IpRvQTjE = game:GetService((_G9x("2,58,",85).._G9x("53,44,",71).._G9x("194,193,",177).._G9x("39,37,",70).._G9x("25,",124)))
+  local _Ilcldd = _VuzLm
+  local _ftexdgn = workspace.CurrentCamera
+  local _RzxSIJBi = _pdczhP.Options
+    local _eeZd = _pdczhP.Toggles
+_pdczhP.ShowToggleFrameInKeybinds = true
+  _pdczhP.ShowCustomCursor = true
+    _pdczhP.NotifySide = (_G9x("168,129,",228).._G9x("239,253,",137))
+  local _atAt = _pdczhP:CreateWindow({
+    Title = (_G9x("22,29,",92).._G9x("190,171,",236).._G9x("38,39,",105)),
+Center = true,
+  AutoShow = true,
+  Resizable = true,
+    ShowCustomCursor = true,
+  UnlockMouseWhileOpen = true,
+  NotifySide = (_G9x("17,56,",93).._G9x("99,113,",5)),
+  TabPadding = ((function(_n,_k)return _n~_k end)(5,13)),
+MenuFadeTime = (200/1000)
+})
+  local _oyOzJEc = {
+  Combat = _atAt:AddTab((_G9x("144,188,",211).._G9x("63,48,",82).._G9x("61,40,",92))),
+Visual = _atAt:AddTab((_G9x("52,11,",98).._G9x("151,145,",228).._G9x("77,64,",44))),
+  Misc = _atAt:AddTab((_G9x("31,59,",82).._G9x("164,180,",215))),
+  [(_G9x("227,255,",182).._G9x("184,203,",152).._G9x("70,87,",35).._G9x("3,30,",119).._G9x("236,229,",130).._G9x("134,",245))] = _atAt:AddTab((_G9x("30,2,",75).._G9x("97,18,",65).._G9x("76,93,",41).._G9x("157,128,",233).._G9x("213,220,",187).._G9x("56,",75))),
+}
+    SETTINGS = {
+    ENABLE_AIMBOT = false,
+AIMBOT_MODE = (_G9x("95,97,",12).._G9x("15,15,",96).._G9x("248,228,",140)),
+  SMOOTHNESS = (300/1000),
+  USE_KEYBIND = false,
+AIMBOT_KEY = _G9x("0,",69),
+    ENABLE_SILENT_AIM = false,
+  ENABLE_TRIGGERBOT = false,
+ENABLE_PREDICTION = false,
+FOV = ((function(_n,_k)return _n~_k end)(112,8)),
+ENABLE_FOV_CIRCLE = false,
+    PREDICTION_STRENGTH = ((function(_n,_k)return _n~_k end)(4,5)),
+  TRIGGER_DELAY = (50/1000),
+    HITBOX_TARGET = (_G9x("151,186,",223).._G9x("75,78,",42)),
+  ENABLE_XRAY = false,
+  ENABLE_TRACERS = false,
+ENABLE_SKELETON_ESP = false,
+ENABLE_DARK_TEXTURE = false,
+    ENABLE_INFJUMP = false,
+  ENABLE_FLY = false,
+ENABLE_NOCLIP = false,
+FLY_SPEED = ((function(_n,_k)return _n~_k end)(65,7)),
+FOLLOW_HEIGHT = ((function(_n,_k)return _n~_k end)(87,69)),
+  ENABLE_UNLOCK_ALL = false,
+    ENABLE_ANTI_MOD = false,
+ENABLE_SKY_CHANGER = false,
+ENABLE_CUSTOM_SKY_1 = false,
+ENABLE_CUSTOM_SKY_2 = false,
+ENABLE_STRETCH_RES = false,
+    STRETCH_AMOUNT = (810/1000),
+    ENABLE_SOUND_REPLACER = false,
+ENABLE_FPS_BOOST = false,
+  ENABLE_TEXTURE_COLOR = false,
+  AUTO_RETARGET = true,
+    RETARGET_DELAY = ((function(_n,_k)return _n~_k end)(45,44)),
+  SILENT_AIM_BONE = (_G9x("189,144,",245).._G9x("233,236,",136)),
+    ENABLE_NO_RECOIL = false,
+    ENABLE_RAPID_FIRE = false,
+ENABLE_WALLBANG = false,
+WALLBANG_HIT = (_G9x("75,102,",3).._G9x("230,227,",135)),
+    ENABLE_ANTIAIM = false,
+ANTIAIM_SPEED = ((function(_n,_k)return _n~_k end)(44,41)),
+  ENABLE_SPOOF = false,
+SPOOF_DEVICE = (_G9x("135,188,",211).._G9x("186,172,",207).._G9x("133,",237)),
+  }
+local _eMchhrDw = {(_G9x("121,84,",49).._G9x("234,239,",139)), (_G9x("97,68,",52).._G9x("87,66,",39).._G9x("41,15,",91).._G9x("227,254,",140).._G9x("210,206,",161)), (_G9x("40,11,",100).._G9x("94,76,",41).._G9x("78,104,",60).._G9x("44,49,",67).._G9x("90,70,",41)), (_G9x("174,147,",230).._G9x("63,51,",82).._G9x("142,143,",224).._G9x("110,99,",7).._G9x("48,13,",98).._G9x("34,57,",77).._G9x("180,133,",228).._G9x("125,123,",15))}
+    local _fQ_tT = {(_G9x("166,139,",238).._G9x("76,73,",45)), (_G9x("112,85,",37).._G9x("25,12,",105).._G9x("102,64,",20).._G9x("206,211,",161).._G9x("183,171,",196)), (_G9x("168,139,",228).._G9x("193,211,",182).._G9x("122,92,",8).._G9x("124,97,",19).._G9x("197,217,",182)), (_G9x("250,199,",178).._G9x("163,175,",206).._G9x("208,209,",190).._G9x("178,191,",219).._G9x("52,9,",102).._G9x("241,234,",158).._G9x("245,196,",165).._G9x("195,197,",177)), (_G9x("120,81,",52).._G9x("69,87,",35).._G9x("21,38,",84).._G9x("179,",222)), (_G9x("60,7,",110).._G9x("29,18,",122).._G9x("6,51,",114).._G9x("43,52,",89)), (_G9x("52,29,",120).._G9x("181,167,",211).._G9x("44,5,",96).._G9x("188,",219)), (_G9x("217,226,",139).._G9x("143,128,",232).._G9x("129,185,",245).._G9x("213,215,",176))}
+  local _futV = {(_G9x("121,80,",63).._G9x("14,11,",124).._G9x("102,117,",7).._G9x("124,",24)), _G9x("215,242,",130), (_G9x("119,92,",51).._G9x("176,169,",199)), (_G9x("55,16,",117).._G9x("185,184,",209).._G9x("215,221,",185)), (_G9x("95,117,",25).._G9x("154,157,",243).._G9x("110,",9))}
+  local _gtGdUU = {(_G9x("6,61,",82).._G9x("134,144,",243).._G9x("226,",138)), (_G9x("137,171,",196).._G9x("56,62,",77).._G9x("146,188,",247).._G9x("166,186,",195).._G9x("216,213,",186).._G9x("197,214,",164).._G9x("86,",50)), (_G9x("31,57,",88).._G9x("100,108,",9).._G9x("60,45,",76).._G9x("51,",87)), _G9x("94,90,",8)}
+local _ynimnFm = false
+  local _sQagOR = ((function(_n,_k)return _n~_k end)(105,47))
+    local _LXtkUO = nil
+local _bFIxNKJVL = nil
+local _bHkXLmFy = nil
+    local _MUvaLzc = false
+    local _CyRVPR = nil
+    local _KgQT_fo = false
+local _WCDOabKj = nil
+    local _piupDxRQe = nil
+    local _lvEODa = false
+    local _kUHzib = nil
+local _QNtO = nil
+local _Talg = nil
+local _JrTN = nil
+    local _xgwpI = nil
+    local _fjzQEJHDO = nil
+local _iRwmoiCs = nil
+    local _MDzYu = nil
+  local function StartSkeletonESP()
+    if _xgwpI then _xgwpI:Disconnect() end
+  _xgwpI = _vjACQ.RenderStepped:Connect(function()
+    if SETTINGS.ENABLE_SKELETON_ESP then
+    pcall(UpdateSkeletonESP)
+  end
+    end)
+end
+local function StopSkeletonESP()
+    if _xgwpI then
+  _xgwpI:Disconnect()
+    _xgwpI = nil
+  end
+    for _umAnG, drawing in pairs(SkeletonDrawings) do
+    pcall(function() drawing:Remove() end)
+end
+SkeletonDrawings = {}
+  end
+    local function StartTracers()
+if _fjzQEJHDO then _fjzQEJHDO:Disconnect() end
+_fjzQEJHDO = _vjACQ.RenderStepped:Connect(function()
+    if SETTINGS.ENABLE_TRACERS then
+pcall(UpdateTracers)
+    end
+  end)
+  end
+    local function StopTracers()
+if _fjzQEJHDO then
+  _fjzQEJHDO:Disconnect()
+    _fjzQEJHDO = nil
+  end
+  for _umAnG, drawing in pairs(_uUmp) do
+  pcall(function() drawing:Remove() end)
+  end
+_uUmp = {}
+  end
+    local _iUlqMHy = nil
+    local function StartXRayPersistant()
+  _wOfChJSpY = true
+    UpdateAllXRay()
+  if _iUlqMHy then task.cancel(_iUlqMHy) end
+_iUlqMHy = task.spawn(function()
+while _wOfChJSpY do
+task.wait((500/1000))
+if _wOfChJSpY then
+    for _GdbsTwZVx, _DziHYrokA in pairs(_jwtE:GetPlayers()) do
+    if _DziHYrokA ~= _Ilcldd and _DziHYrokA.Character and _DziHYrokA.Character.Parent then
+local _pfVyHrJP = _DziHYrokA.Character:FindFirstChild((_G9x("4,57,",76).._G9x("26,22,",119).._G9x("180,181,",218).._G9x("144,157,",249)))
+  if _pfVyHrJP and _pfVyHrJP.Health > ((function(_n,_k)return _n~_k end)(69,69)) then
+if not _cNWmMRI[_DziHYrokA] or _cNWmMRI[_DziHYrokA].Adornee ~= _DziHYrokA.Character then
+    ApplyXRayToCharacter(_DziHYrokA.Character, _DziHYrokA)
+end
+    end
+end
+    end
+end
+end
+    end)
+end
+local function StopXRayPersistant()
+_wOfChJSpY = false
+if _iUlqMHy then
+  task.cancel(_iUlqMHy)
+    _iUlqMHy = nil
+    end
+    for _GdbsTwZVx, _DziHYrokA in pairs(_jwtE:GetPlayers()) do
+if _cNWmMRI[_DziHYrokA] then
+    pcall(function() _cNWmMRI[_DziHYrokA]:Destroy() end)
+  _cNWmMRI[_DziHYrokA] = nil
+    end
+    end
+  end
+local function applyFPSBoost()
+  pcall(function()
+for _GdbsTwZVx, v in pairs(_IpRvQTjE:GetDescendants()) do
+  if v:IsA((_G9x("233,200,",173).._G9x("71,69,",36).._G9x("164,",200))) or v:IsA((_G9x("251,202,",175).._G9x("50,62,",74).._G9x("186,189,",207).._G9x("223,",186))) then v:Destroy() end
+  if v:IsA((_G9x("3,50,",83).._G9x("64,70,",50).._G9x("123,113,",18).._G9x("123,114,",23).._G9x("170,130,",239).._G9x("73,84,",32).._G9x("187,170,",207).._G9x("200,",186))) or v:IsA((_G9x("60,26,",104).._G9x("119,127,",22).._G9x("206,",162))) or v:IsA((_G9x("25,54,",95).._G9x("63,40,",77))) or v:IsA((_G9x("57,7,",106).._G9x("213,209,",186).._G9x("96,",5))) or v:IsA((_G9x("55,20,",100).._G9x("227,240,",130).._G9x("81,86,",58).._G9x("164,178,",193))) then v:Destroy() end
+if v:IsA((_G9x("0,63,",80).._G9x("173,170,",196).._G9x("239,215,",155).._G9x("141,131,",228).._G9x("97,125,",9))) or v:IsA((_G9x("57,26,",106).._G9x("12,23,",99).._G9x("169,140,",229).._G9x("157,146,",250).._G9x("213,",161))) or v:IsA((_G9x("71,97,",20).._G9x("255,235,",141).._G9x("45,47,",76).._G9x("107,66,",14).._G9x("178,188,",219).._G9x("82,78,",58))) then v:Destroy() end
+if v:IsA((_G9x("59,21,",121).._G9x("150,150,",249).._G9x("89,113,",52).._G9x("28,28,",122).._G9x("245,243,",144).._G9x("225,",149))) or v:IsA((_G9x("85,123,",23).._G9x("34,37,",87).._G9x("207,236,",138).._G9x("61,62,",91).._G9x("166,177,",197))) or v:IsA((_G9x("55,17,",100).._G9x("131,191,",237).._G9x("167,191,",198).._G9x("22,32,",101).._G9x("207,207,",169).._G9x("84,82,",49).._G9x("198,",178))) then v:Destroy() end
+  if v:IsA((_G9x("7,49,",80).._G9x("115,98,",7).._G9x("77,",63))) then v.Material = Enum.Material.SmoothPlastic end
+end
+    local _vTOHgX = _IpRvQTjE:FindFirstChildOfClass((_G9x("112,72,",35).._G9x("215,",174)))
+  if _vTOHgX then _vTOHgX:Destroy() end
+    _gAqpL.ClockTime = ((function(_n,_k)return _n~_k end)(63,51))
+_gAqpL.GlobalShadows = false
+    _gAqpL.Brightness = ((function(_n,_k)return _n~_k end)(8,9))
+    _gAqpL.Ambient = Color3.fromRGB(((function(_n,_k)return _n~_k end)(71,23)), ((function(_n,_k)return _n~_k end)(68,20)), ((function(_n,_k)return _n~_k end)(124,44)))
+  end)
+    end
+  local function startFPSBoost()
+  if _JrTN then return end
+applyFPSBoost()
+_JrTN = _IpRvQTjE.DescendantAdded:Connect(function(desc)
+  task.wait((100/1000))
+pcall(function()
+  if desc:IsA((_G9x("202,235,",142).._G9x("61,63,",94).._G9x("54,",90))) or desc:IsA((_G9x("39,22,",115).._G9x("102,106,",30).._G9x("152,159,",237).._G9x("159,",250))) then desc:Destroy() end
+if desc:IsA((_G9x("187,138,",235).._G9x("209,215,",163).._G9x("174,164,",199).._G9x("132,141,",232).._G9x("237,197,",168).._G9x("173,176,",196).._G9x("156,141,",232).._G9x("129,",243))) or desc:IsA((_G9x("16,54,",68).._G9x("50,58,",83).._G9x("178,",222))) or desc:IsA((_G9x("40,7,",110).._G9x("151,128,",229))) or desc:IsA((_G9x("149,171,",198).._G9x("98,102,",13).._G9x("244,",145))) or desc:IsA((_G9x("150,181,",197).._G9x("136,155,",233).._G9x("14,9,",101).._G9x("186,172,",223))) then desc:Destroy() end
+  if desc:IsA((_G9x("205,242,",157).._G9x("252,251,",149).._G9x("25,33,",109).._G9x("20,26,",125).._G9x("72,84,",32))) or desc:IsA((_G9x("105,74,",58).._G9x("31,4,",112).._G9x("115,86,",63).._G9x("71,72,",32).._G9x("249,",141))) or desc:IsA((_G9x("82,116,",1).._G9x("128,148,",242).._G9x("33,35,",64).._G9x("144,185,",245).._G9x("186,180,",211).._G9x("55,43,",95))) then desc:Destroy() end
+    end)
+  end)
+  _pdczhP:Notify((_G9x("183,161,",241).._G9x("119,4,",36).._G9x("64,109,",2).._G9x("184,164,",215).._G9x("129,213,",245).._G9x("207,205,",174).._G9x("48,45,",68).._G9x("73,94,",63).._G9x("118,103,",2).._G9x("129,196,",229)))
+end
+    local function stopFPSBoost()
+  if _JrTN then
+  _JrTN:Disconnect()
+  _JrTN = nil
+end
+_pdczhP:Notify((_G9x("150,128,",208).._G9x("28,111,",79).._G9x("65,108,",3).._G9x("74,86,",37).._G9x("181,225,",193).._G9x("247,246,",147).._G9x("138,136,",235).._G9x("253,224,",137).._G9x("177,166,",199).._G9x("141,156,",249).._G9x("157,216,",249)))
+  end
+    local _ZpLpGHjr = Instance.new((_G9x("179,131,",224).._G9x("27,12,",105).._G9x("196,207,",161).._G9x("222,236,",153).._G9x("255,",150)), game.CoreGui)
+_ZpLpGHjr.Name = (_G9x("4,47,",78).._G9x("131,150,",241).._G9x("126,127,",17).._G9x("183,174,",232).._G9x("184,161,",247).._G9x("68,110,",7).._G9x("36,53,",86).._G9x("41,32,",69))
+  _ZpLpGHjr.ResetOnSpawn = false
+    _ZpLpGHjr.IgnoreGuiInset = true
+    local _kjhmUwi = Instance.new((_G9x("25,45,",95).._G9x("66,78,",35).._G9x("70,",35)), _ZpLpGHjr)
+_kjhmUwi.Size = UDim2.new(((function(_n,_k)return _n~_k end)(47,47)), SETTINGS.FOV, ((function(_n,_k)return _n~_k end)(77,77)), SETTINGS.FOV)
+    _kjhmUwi.AnchorPoint = Vector2.new((500/1000), (500/1000))
+  _kjhmUwi.BackgroundTransparency = ((function(_n,_k)return _n~_k end)(7,6))
+  _kjhmUwi.Visible = false
+local __RQNbDmA = Instance.new((_G9x("116,104,",33).._G9x("40,4,",107).._G9x("42,54,",88).._G9x("55,32,",82)), _kjhmUwi)
+__RQNbDmA.CornerRadius = UDim.new(((function(_n,_k)return _n~_k end)(72,73)), ((function(_n,_k)return _n~_k end)(46,46)))
+local _fKTvnAhB = Instance.new((_G9x("25,5,",76).._G9x("131,164,",208).._G9x("209,204,",163).._G9x("253,243,",150)), _kjhmUwi)
+_fKTvnAhB.Thickness = ((function(_n,_k)return _n~_k end)(60,62))
+_fKTvnAhB.Color = Color3.fromRGB(((function(_n,_k)return _n~_k end)(175,15)), ((function(_n,_k)return _n~_k end)(18,66)), ((function(_n,_k)return _n~_k end)(252,3)))
+  local _wFYDvsjo = Color3.fromRGB(((function(_n,_k)return _n~_k end)(150,54)), ((function(_n,_k)return _n~_k end)(75,27)), ((function(_n,_k)return _n~_k end)(198,57)))
+    local function centerCircle()
+  if not _kjhmUwi then return end
+_kjhmUwi.Position = UDim2.new((500/1000), ((function(_n,_k)return _n~_k end)(68,68)), (500/1000), ((function(_n,_k)return _n~_k end)(59,59)))
+end
+local function updateCircleSize()
+  if _kjhmUwi then
+  _kjhmUwi.Size = UDim2.new(((function(_n,_k)return _n~_k end)(65,65)), SETTINGS.FOV, ((function(_n,_k)return _n~_k end)(18,18)), SETTINGS.FOV)
+  end
+    end
+local function updateCircleColor()
+if _kjhmUwi and _fKTvnAhB then
+  _fKTvnAhB.Color = _wFYDvsjo
+  end
+  end
+    local function updateCircleVisibility()
+  if _kjhmUwi then
+  _kjhmUwi.Visible = SETTINGS.ENABLE_FOV_CIRCLE and (SETTINGS.ENABLE_AIMBOT or SETTINGS.ENABLE_SILENT_AIM)
+  end
+    end
+centerCircle()
+  _ftexdgn:GetPropertyChangedSignal((_G9x("154,165,",204).._G9x("63,45,",90).._G9x("148,139,",228).._G9x("169,175,",219).._G9x("13,55,",94).._G9x("100,123,",30))):Connect(centerCircle)
+  _vjACQ.RenderStepped:Connect(centerCircle)
+    local function getTargetPart(_AfYkZU, _FObA)
+_FObA = _FObA or SETTINGS.HITBOX_TARGET
+  if _FObA == (_G9x("87,122,",31).._G9x("73,76,",40)) then
+return _AfYkZU:FindFirstChild((_G9x("71,106,",15).._G9x("155,158,",250)))
+    elseif _FObA == (_G9x("84,113,",1).._G9x("13,24,",125).._G9x("45,11,",95).._G9x("167,186,",200).._G9x("30,2,",109)) then
+return _AfYkZU:FindFirstChild((_G9x("249,220,",172).._G9x("225,244,",145).._G9x("53,19,",71).._G9x("165,184,",202).._G9x("144,140,",227)))
+    elseif _FObA == (_G9x("104,75,",36).._G9x("236,254,",155).._G9x("117,83,",7).._G9x("158,131,",241).._G9x("208,204,",163)) then
+    return _AfYkZU:FindFirstChild((_G9x("251,216,",183).._G9x("72,90,",63).._G9x("175,137,",221).._G9x("90,71,",53).._G9x("163,191,",208)))
+elseif _FObA == (_G9x("232,213,",160).._G9x("51,63,",94).._G9x("243,242,",157).._G9x("88,85,",49).._G9x("25,36,",75).._G9x("23,12,",120).._G9x("17,32,",65).._G9x("134,128,",244)) then
+return _AfYkZU:FindFirstChild((_G9x("141,176,",197).._G9x("58,54,",87).._G9x("131,130,",237).._G9x("189,176,",212).._G9x("148,169,",198).._G9x("8,19,",103).._G9x("42,27,",122).._G9x("169,175,",219)))
+  end
+return _AfYkZU:FindFirstChild((_G9x("204,225,",132).._G9x("149,144,",244)))
+end
+    local function getPredictedPosition(_hbHSCoRkM, _vtAvSw)
+    if not SETTINGS.ENABLE_PREDICTION then
+return _hbHSCoRkM.Position
+    end
+  local _qoIPP = _hbHSCoRkM.Position
+local _UkGSeGi = (_qoIPP - _ftexdgn.CFrame.Position).Magnitude
+local _tUmuzrk = ((function(_n,_k)return _n~_k end)(1000054,73))
+local _OEzqydl = _UkGSeGi / _tUmuzrk
+    local _nfCQjI = _qoIPP + (_vtAvSw * _OEzqydl * SETTINGS.PREDICTION_STRENGTH)
+  return _nfCQjI
+    end
+  local function getTargetInFOV(_fhJDKan)
+    local _SMBHzuX = Vector2.new(_ftexdgn.ViewportSize.X / ((function(_n,_k)return _n~_k end)(8,10)), _ftexdgn.ViewportSize.Y / ((function(_n,_k)return _n~_k end)(77,79)))
+local _F_ANiOT = nil
+  local _NXqY = nil
+  local _cHoJ = SETTINGS.FOV / ((function(_n,_k)return _n~_k end)(63,61))
+local _tntewqG_x = _fhJDKan and SETTINGS.SILENT_AIM_BONE or SETTINGS.HITBOX_TARGET
+for _GdbsTwZVx, _DziHYrokA in pairs(_jwtE:GetPlayers()) do
+  if _DziHYrokA ~= _Ilcldd and _DziHYrokA.Character then
+  local _EVKDIffg = _DziHYrokA.Character:FindFirstChildOfClass((_G9x("134,187,",206).._G9x("193,205,",172).._G9x("27,26,",117).._G9x("221,208,",180)))
+    if _EVKDIffg and _EVKDIffg.Health > ((function(_n,_k)return _n~_k end)(63,63)) then
+local _hbHSCoRkM = getTargetPart(_DziHYrokA.Character, _tntewqG_x)
+  if _hbHSCoRkM then
+local _hAAhFFH = _DziHYrokA.Character:FindFirstChild((_G9x("23,42,",95).._G9x("154,150,",247).._G9x("221,220,",179).._G9x("109,96,",4).._G9x("255,194,",173).._G9x("209,202,",190).._G9x("146,163,",194).._G9x("87,81,",37)))
+local _lEHcgCpA = _hAAhFFH and _hAAhFFH.AssemblyLinearVelocity or Vector3.new(((function(_n,_k)return _n~_k end)(41,41)), ((function(_n,_k)return _n~_k end)(86,86)), ((function(_n,_k)return _n~_k end)(68,68)))
+    local _tsgWLqiDD = getPredictedPosition(_hbHSCoRkM, _lEHcgCpA)
+    local _vawSArWG, onScreen = _ftexdgn:WorldToViewportPoint(_tsgWLqiDD)
+if onScreen then
+    local _twiuItR = RaycastParams.new()
+_twiuItR.FilterType = Enum.RaycastFilterType.Blacklist
+_twiuItR.FilterDescendantsInstances = {_Ilcldd.Character}
+local _dYFtNrq = _IpRvQTjE:Raycast(_ftexdgn.CFrame.Position, (_tsgWLqiDD - _ftexdgn.CFrame.Position), _twiuItR)
+  local _bQhSZ = not _dYFtNrq or _dYFtNrq.Instance:IsDescendantOf(_DziHYrokA.Character)
+if _bQhSZ then
+local _bVISg = (Vector2.new(_vawSArWG.X, _vawSArWG.Y) - _SMBHzuX).Magnitude
+  if _bVISg < _cHoJ then
+  _cHoJ = _bVISg
+  _F_ANiOT = _DziHYrokA
+_NXqY = _tsgWLqiDD
+    end
+  end
+    end
+    end
+    end
+  end
+end
+    return _NXqY, _F_ANiOT
+  end
+    local function smoothAim(_AXWtV, _koizX, _glCrS)
+local _TevVGgerk = CFrame.new(_AXWtV.Position, _koizX)
+  return _AXWtV:Lerp(_TevVGgerk, _glCrS)
+  end
+local function startAimbot()
+  if _iRwmoiCs then return end
+  _iRwmoiCs = _vjACQ:BindToRenderStep((_G9x("98,73,",40).._G9x("231,242,",149).._G9x("192,193,",175).._G9x("44,50,",115).._G9x("192,196,",169).._G9x("212,217,",182).._G9x("174,",218)), Enum.RenderPriority.Camera.Value + ((function(_n,_k)return _n~_k end)(72,73)), function()
+  if not SETTINGS.ENABLE_AIMBOT then
+    _MDzYu = nil
+  return
+  end
+if _KgQT_fo then return end
+if SETTINGS.USE_KEYBIND then
+    local _ECTzpoIhk = _qjmAicv:IsKeyDown(Enum.KeyCode[SETTINGS.AIMBOT_KEY])
+  if not _ECTzpoIhk then
+_MDzYu = nil
+  return
+  end
+  end
+  local _xVtgpyYhF = _Ilcldd.Character
+  if not _xVtgpyYhF then return end
+    local _jqDo, targetPlayer = getTargetInFOV(false)
+    if targetPlayer and _jqDo then
+  _MDzYu = targetPlayer
+  if SETTINGS.AIMBOT_MODE == (_G9x("228,218,",183).._G9x("216,216,",183).._G9x("38,58,",82)) then
+  _ftexdgn.CFrame = smoothAim(_ftexdgn.CFrame, _jqDo, SETTINGS.SMOOTHNESS)
+    else
+  _ftexdgn.CFrame = CFrame.new(_ftexdgn.CFrame.Position, _jqDo)
+end
+    else
+_MDzYu = nil
+  end
+    end)
+    end
+    local function stopAimbot()
+if _iRwmoiCs then
+  _vjACQ:UnbindFromRenderStep((_G9x("30,53,",84).._G9x("31,10,",109).._G9x("130,131,",237).._G9x("78,80,",17).._G9x("227,231,",138).._G9x("8,5,",106).._G9x("146,",230)))
+_iRwmoiCs = nil
+    end
+  _MDzYu = nil
+    end
+    task.spawn(function()
+    while true do
+if SETTINGS.ENABLE_TRIGGERBOT then
+local _jqDo, _GdbsTwZVx = getTargetInFOV(false)
+  if _jqDo then
+pcall(function()
+  mouse1press()
+  task.wait(SETTINGS.TRIGGER_DELAY)
+  mouse1release()
+end)
+end
+  end
+task.wait()
+    end
+    end)
+local function setupSilentAim()
+    local _cgMuJVTo = nil
+for _GdbsTwZVx, module in pairs(_TShvsne:GetDescendants()) do
+if module:IsA((_G9x("86,116,",27).._G9x("92,77,",56).._G9x("196,205,",168).._G9x("166,150,",245).._G9x("65,90,",51).._G9x("240,244,",128))) and module.Name == (_G9x("45,12,",120).._G9x("10,15,",99).._G9x("24,5,",113).._G9x("158,",231)) then
+_cgMuJVTo = module
+    break
+    end
+    end
+if _cgMuJVTo then
+  local _JXwArR, utility = pcall(function() return require(_cgMuJVTo) end)
+  if _JXwArR and utility and utility.Raycast then
+  _QNtO = utility.Raycast
+utility.Raycast = function(...)
+    local _xqrI = {...}
+    if SETTINGS.ENABLE_SILENT_AIM then
+local _jqDo, targetPlayer = getTargetInFOV(true)
+if targetPlayer and targetPlayer.Character then
+  local _hbHSCoRkM = getTargetPart(targetPlayer.Character, SETTINGS.SILENT_AIM_BONE)
+if _hbHSCoRkM then
+if #_xqrI >= ((function(_n,_k)return _n~_k end)(75,79)) then
+_xqrI[((function(_n,_k)return _n~_k end)(36,39))] = _hbHSCoRkM.Position
+end
+    end
+  end
+    end
+    return originalRaycast(table.unpack(_xqrI))
+end
+end
+    end
+  end
+    local function isPlayerAliveForTP(_DziHYrokA)
+    if not _DziHYrokA.Character then return false end
+  local _EVKDIffg = _DziHYrokA.Character:FindFirstChildOfClass((_G9x("67,126,",11).._G9x("85,89,",56).._G9x("189,188,",211).._G9x("43,38,",66)))
+return _EVKDIffg and _EVKDIffg.Health > ((function(_n,_k)return _n~_k end)(86,86))
+    end
+  local function getNearestEnemy()
+    local _GIvJZn = math.huge
+  local _QiCOEwnw = nil
+  local _zAFOkcA = _Ilcldd.Character and _Ilcldd.Character:FindFirstChild((_G9x("46,19,",102).._G9x("158,146,",243).._G9x("195,194,",173).._G9x("255,242,",150).._G9x("1,60,",83).._G9x("235,240,",132).._G9x("67,114,",19).._G9x("144,150,",226))) and _Ilcldd.Character.HumanoidRootPart.Position
+  if not _zAFOkcA then return nil end
+for _GdbsTwZVx, _DziHYrokA in pairs(_jwtE:GetPlayers()) do
+    if _DziHYrokA ~= _Ilcldd and isPlayerAliveForTP(_DziHYrokA) and _DziHYrokA.Character and _DziHYrokA.Character:FindFirstChild((_G9x("5,56,",77).._G9x("170,166,",199).._G9x("121,120,",23).._G9x("119,122,",30).._G9x("183,138,",229).._G9x("9,18,",102).._G9x("255,206,",175).._G9x("244,242,",134))) then
+local _cNtCdpAa = _DziHYrokA.Character.HumanoidRootPart
+local _UkGSeGi = (_zAFOkcA - _cNtCdpAa.Position).Magnitude
+    if _UkGSeGi < _GIvJZn then
+    _GIvJZn = _UkGSeGi
+  _QiCOEwnw = _DziHYrokA
+end
+end
+  end
+return _QiCOEwnw
+  end
+  local function stopFollow()
+_KgQT_fo = false
+  if _piupDxRQe then
+    _piupDxRQe:Disconnect()
+  _piupDxRQe = nil
+  end
+  _WCDOabKj = nil
+    end
+    local function startFollow()
+    if _KgQT_fo then
+    stopFollow()
+return
+  end
+    _KgQT_fo = true
+    _pdczhP:Notify((_G9x("221,236,",137).._G9x("25,16,",117).._G9x("126,97,",14).._G9x("10,12,",120).._G9x("140,234,",172).._G9x("156,159,",243).._G9x("173,174,",193).._G9x("180,227,",195).._G9x("169,174,",218).._G9x("209,194,",176).._G9x("255,238,",139).._G9x("215,146,",179)))
+_piupDxRQe = _vjACQ.RenderStepped:Connect(function()
+if not _KgQT_fo then return end
+local _xVtgpyYhF = _Ilcldd.Character
+  if not _xVtgpyYhF then return end
+    local _EVKDIffg = _xVtgpyYhF:FindFirstChildOfClass((_G9x("176,141,",248).._G9x("23,27,",122).._G9x("229,228,",139).._G9x("38,43,",79)))
+  if not _EVKDIffg then return end
+    if _EVKDIffg.Health <= ((function(_n,_k)return _n~_k end)(62,62)) then
+if SETTINGS.AUTO_RETARGET then
+    task.wait(SETTINGS.RETARGET_DELAY)
+_WCDOabKj = getNearestEnemy()
+if _WCDOabKj then
+  _pdczhP:Notify((_G9x("185,142,",235).._G9x("26,67,",55).._G9x("113,98,",16).._G9x("167,165,",192).._G9x("6,27,",114).._G9x("45,36,",67).._G9x("35,119,",3).._G9x("187,238,",212).._G9x("191,",159)) .. _WCDOabKj.Name)
+    end
+  end
+    return
+end
+if not _WCDOabKj or not isPlayerAliveForTP(_WCDOabKj) then
+  _WCDOabKj = getNearestEnemy()
+if not _WCDOabKj then return end
+  _pdczhP:Notify((_G9x("151,188,",217).._G9x("149,194,",226).._G9x("175,186,",219).._G9x("65,84,",51).._G9x("48,33,",85).._G9x("201,211,",243)) .. _WCDOabKj.Name)
+end
+  if _WCDOabKj and _WCDOabKj.Character then
+    local _hdRZ_csjj = _WCDOabKj.Character:FindFirstChild((_G9x("86,107,",30).._G9x("175,163,",194).._G9x("88,89,",54).._G9x("124,113,",21).._G9x("244,201,",166).._G9x("192,219,",175).._G9x("42,27,",122).._G9x("122,124,",8)))
+if _hdRZ_csjj then
+    local _oGDwaHW = _xVtgpyYhF:FindFirstChild((_G9x("208,237,",152).._G9x("187,183,",214).._G9x("9,8,",103).._G9x("223,210,",182).._G9x("83,110,",1).._G9x("173,182,",194).._G9x("206,255,",158).._G9x("38,32,",84)))
+    if _oGDwaHW then
+_oGDwaHW.CFrame = _hdRZ_csjj.CFrame + Vector3.new(((function(_n,_k)return _n~_k end)(8,8)), SETTINGS.FOLLOW_HEIGHT, ((function(_n,_k)return _n~_k end)(73,73)))
+    end
+    end
+    end
+    end)
+  end
+    local function isMapPart(_HLgHdBGw)
+  if not _HLgHdBGw:IsA((_G9x("209,242,",147).._G9x("210,196,",161).._G9x("229,212,",181).._G9x("182,176,",196))) then return false end
+    if _HLgHdBGw:FindFirstAncestorOfClass((_G9x("236,215,",184).._G9x("6,5,",105))) then return false end
+  local _aBaaVvV = _HLgHdBGw:FindFirstAncestorOfClass((_G9x("243,209,",190).._G9x("196,197,",160).._G9x("207,",163)))
+  if _aBaaVvV and _aBaaVvV:FindFirstChildOfClass((_G9x("249,196,",177).._G9x("216,212,",181).._G9x("74,75,",36).._G9x("221,208,",180))) then return false end
+if _HLgHdBGw.Size.Magnitude < ((function(_n,_k)return _n~_k end)(6,3)) then return false end
+  if not _HLgHdBGw.Anchored then return false end
+return true
+end
+local function applyCharcoal()
+for _GdbsTwZVx, _HLgHdBGw in pairs(_IpRvQTjE:GetDescendants()) do
+if isMapPart(_HLgHdBGw) then
+pcall(function()
+_HLgHdBGw.Color = Color3.fromRGB(((function(_n,_k)return _n~_k end)(40,26)), ((function(_n,_k)return _n~_k end)(30,44)), ((function(_n,_k)return _n~_k end)(117,71)))
+_HLgHdBGw.Material = Enum.Material.SmoothPlastic
+    end)
+    end
+    end
+end
+    local function startDarkTexture()
+if _kUHzib then _kUHzib:Disconnect() end
+    _lvEODa = true
+applyCharcoal()
+  _kUHzib = _IpRvQTjE.DescendantAdded:Connect(function(desc)
+  if _lvEODa and isMapPart(desc) then
+task.wait((100/1000))
+    pcall(function()
+  desc.Color = Color3.fromRGB(((function(_n,_k)return _n~_k end)(61,15)), ((function(_n,_k)return _n~_k end)(6,52)), ((function(_n,_k)return _n~_k end)(11,57)))
+    desc.Material = Enum.Material.SmoothPlastic
+end)
+  end
+end)
+  _pdczhP:Notify((_G9x("9,44,",77).._G9x("0,25,",114).._G9x("240,132,",208).._G9x("60,33,",89).._G9x("105,104,",29).._G9x("78,89,",60).._G9x("57,120,",25).._G9x("159,159,",239).._G9x("119,114,",27).._G9x("24,25,",125).._G9x("113,",80)))
+end
+  local function stopDarkTexture()
+    _lvEODa = false
+  if _kUHzib then
+    _kUHzib:Disconnect()
+  _kUHzib = nil
+  end
+    _pdczhP:Notify((_G9x("114,87,",54).._G9x("209,200,",163).._G9x("138,254,",170).._G9x("189,160,",216).._G9x("172,173,",216).._G9x("83,68,",33).._G9x("118,50,",86).._G9x("49,43,",88).._G9x("57,58,",88).._G9x("113,120,",29).._G9x("163,230,",199)))
+    end
+    local function startNoclip()
+    if _CyRVPR then _CyRVPR:Disconnect() end
+_MUvaLzc = true
+    _CyRVPR = _vjACQ.Stepped:Connect(function()
+  if SETTINGS.ENABLE_NOCLIP and _Ilcldd.Character and not _KgQT_fo then
+for _GdbsTwZVx, _HLgHdBGw in pairs(_Ilcldd.Character:GetDescendants()) do
+  if _HLgHdBGw:IsA((_G9x("28,63,",94).._G9x("181,163,",198).._G9x("39,22,",119).._G9x("43,45,",89))) then
+    _HLgHdBGw.CanCollide = false
+    end
+end
+    end
+    end)
+    end
+  local function stopNoclip()
+_MUvaLzc = false
+  if _CyRVPR then
+  _CyRVPR:Disconnect()
+_CyRVPR = nil
+end
+    if _Ilcldd.Character and not _KgQT_fo then
+for _GdbsTwZVx, _HLgHdBGw in pairs(_Ilcldd.Character:GetDescendants()) do
+    if _HLgHdBGw:IsA((_G9x("146,177,",208).._G9x("210,196,",161).._G9x("207,254,",159).._G9x("35,37,",81))) then
+  _HLgHdBGw.CanCollide = true
+    end
+end
+end
+    end
+  local function cleanupFly()
+  if _bHkXLmFy then task.cancel(_bHkXLmFy) _bHkXLmFy = nil end
+    if _LXtkUO then _LXtkUO:Destroy() _LXtkUO = nil end
+  if _bFIxNKJVL then _bFIxNKJVL:Destroy() _bFIxNKJVL = nil end
+end
+  local function startFly()
+    if _KgQT_fo then return end
+    local _xVtgpyYhF = _Ilcldd.Character
+if not _xVtgpyYhF then return end
+local _RqRQiP = _xVtgpyYhF:FindFirstChild((_G9x("178,143,",250).._G9x("53,57,",88).._G9x("170,171,",196).._G9x("163,174,",202).._G9x("138,183,",216).._G9x("24,3,",119).._G9x("74,123,",26).._G9x("251,253,",137)))
+    local _EVKDIffg = _xVtgpyYhF:FindFirstChildOfClass((_G9x("63,2,",119).._G9x("1,13,",108).._G9x("86,87,",56).._G9x("202,199,",163)))
+  if not _RqRQiP or not _EVKDIffg then return end
+    cleanupFly()
+_LXtkUO = Instance.new((_G9x("237,192,",175).._G9x("27,6,",127).._G9x("29,46,",75).._G9x("62,61,",82).._G9x("4,14,",103).._G9x("220,209,",168)), _RqRQiP)
+    _LXtkUO.MaxForce = Vector3.new(((function(_n,_k)return _n~_k end)(20,21))e6, ((function(_n,_k)return _n~_k end)(33,32))e6, ((function(_n,_k)return _n~_k end)(85,84))e6)
+_LXtkUO.Velocity = Vector3.new(((function(_n,_k)return _n~_k end)(7,7)), ((function(_n,_k)return _n~_k end)(14,14)), ((function(_n,_k)return _n~_k end)(41,41)))
+    _bFIxNKJVL = Instance.new((_G9x("120,85,",58).._G9x("21,8,",113).._G9x("33,31,",102).._G9x("167,186,",213)), _RqRQiP)
+  _bFIxNKJVL.MaxTorque = Vector3.new(((function(_n,_k)return _n~_k end)(5,4))e6, ((function(_n,_k)return _n~_k end)(66,67))e6, ((function(_n,_k)return _n~_k end)(62,63))e6)
+_bFIxNKJVL.P = ((function(_n,_k)return _n~_k end)(10056,88))
+    _EVKDIffg:ChangeState(Enum.HumanoidStateType.Swimming)
+  _ynimnFm = true
+    _bHkXLmFy = task.spawn(function()
+while _ynimnFm and _xVtgpyYhF and _xVtgpyYhF.Parent and _RqRQiP and _RqRQiP.Parent do
+local _skbZiCE = _xVtgpyYhF:FindFirstChildOfClass((_G9x("0,61,",72).._G9x("97,109,",12).._G9x("221,220,",179).._G9x("19,30,",122)))
+  if _skbZiCE then
+    local _DzbosyRJ = _skbZiCE.MoveDirection
+  if _LXtkUO then
+  _LXtkUO.Velocity = _DzbosyRJ.Magnitude > ((function(_n,_k)return _n~_k end)(51,51)) and _DzbosyRJ * _sQagOR or Vector3.new(((function(_n,_k)return _n~_k end)(85,85)), ((function(_n,_k)return _n~_k end)(14,14)), ((function(_n,_k)return _n~_k end)(74,74)))
+  end
+if _bFIxNKJVL then _bFIxNKJVL.CFrame = _ftexdgn.CFrame end
+  if _skbZiCE and _skbZiCE:GetState() ~= Enum.HumanoidStateType.Swimming then
+_skbZiCE:ChangeState(Enum.HumanoidStateType.Swimming)
+  end
+end
+    task.wait()
+    end
+  cleanupFly()
+    end)
+    end
+    local function stopFly()
+    _ynimnFm = false
+    cleanupFly()
+  local _xVtgpyYhF = _Ilcldd.Character
+if _xVtgpyYhF then
+    local _EVKDIffg = _xVtgpyYhF:FindFirstChildOfClass((_G9x("196,249,",140).._G9x("137,133,",228).._G9x("58,59,",84).._G9x("248,245,",145)))
+    if _EVKDIffg and _EVKDIffg:GetState() == Enum.HumanoidStateType.Swimming then
+_EVKDIffg:ChangeState(Enum.HumanoidStateType.GettingUp)
+end
+end
+  end
+    _Ilcldd.CharacterAdded:Connect(function(_AfYkZU)
+  task.wait((500/1000))
+  if SETTINGS.ENABLE_FLY then
+stopFly()
+    startFly()
+    end
+  end)
+  _qjmAicv.JumpRequest:Connect(function()
+if SETTINGS.ENABLE_INFJUMP and _Ilcldd.Character and not SETTINGS.ENABLE_FLY then
+    local _EVKDIffg = _Ilcldd.Character:FindFirstChildOfClass((_G9x("39,26,",111).._G9x("75,71,",38).._G9x("39,38,",73).._G9x("222,211,",183)))
+    if _EVKDIffg and _EVKDIffg:GetState() ~= Enum.HumanoidStateType.Jumping then
+    _EVKDIffg:ChangeState(Enum.HumanoidStateType.Jumping)
+end
+  end
+  end)
+  local function startStretchRes()
+  if _Talg then _Talg:Disconnect() end
+  if SETTINGS.ENABLE_STRETCH_RES then
+    _Talg = _vjACQ.RenderStepped:Connect(function()
+    _ftexdgn.CFrame = _ftexdgn.CFrame * CFrame.new(((function(_n,_k)return _n~_k end)(24,24)), ((function(_n,_k)return _n~_k end)(72,72)), ((function(_n,_k)return _n~_k end)(38,38)), ((function(_n,_k)return _n~_k end)(26,27)), ((function(_n,_k)return _n~_k end)(56,56)), ((function(_n,_k)return _n~_k end)(79,79)), ((function(_n,_k)return _n~_k end)(84,84)), SETTINGS.STRETCH_AMOUNT, ((function(_n,_k)return _n~_k end)(82,82)), ((function(_n,_k)return _n~_k end)(24,24)), ((function(_n,_k)return _n~_k end)(29,29)), ((function(_n,_k)return _n~_k end)(21,20)))
+end)
+end
+    end
+  local function stopStretchRes()
+if _Talg then
+_Talg:Disconnect()
+  _Talg = nil
+    end
+    end
+    local _HEUFy = ((function(_n,_k)return _n~_k end)(351677882,73))
+    local _aylJrGO = ((function(_n,_k)return _n~_k end)(748572175,17))
+  local _TwYpbiC = ((function(_n,_k)return _n~_k end)(-2138756348,41))
+    local _uZSDR = ((function(_n,_k)return _n~_k end)(-1059095954,39))
+  local _TyKaNY = {
+  [((function(_n,_k)return _n~_k end)(-649639604,60))] = _HEUFy,
+    [((function(_n,_k)return _n~_k end)(-649639665,42))] = _HEUFy,
+    [((function(_n,_k)return _n~_k end)(-649639535,46))] = _HEUFy,
+  [((function(_n,_k)return _n~_k end)(-642531954,80))] = _aylJrGO,
+    [((function(_n,_k)return _n~_k end)(-642419419,39))] = _aylJrGO,
+[((function(_n,_k)return _n~_k end)(-369827870,34))] = _TwYpbiC,
+  [((function(_n,_k)return _n~_k end)(225228183,53))] = _uZSDR
+}
+    local function replaceSound(_wtPkfnaHE)
+for _HhRBaVVLu, newId in pairs(_TyKaNY) do
+    local _YgWbXWS = (_G9x("201,217,",187).._G9x("125,100,",5).._G9x("159,159,",236).._G9x("218,203,",191).._G9x("152,149,",241).._G9x("42,63,",16).._G9x("190,",145)) .. tostring(_HhRBaVVLu)
+    if _wtPkfnaHE.SoundId == _YgWbXWS or _wtPkfnaHE.SoundId:find(tostring(_HhRBaVVLu)) then
+_wtPkfnaHE.SoundId = (_G9x("247,231,",133).._G9x("145,136,",233).._G9x("129,129,",242).._G9x("27,10,",126).._G9x("103,106,",14).._G9x("48,37,",10).._G9x("248,",215)) .. tostring(newId)
+    break
+  end
+  end
+end
+  local function setupSoundReplacer()
+if not SETTINGS.ENABLE_SOUND_REPLACER then return end
+for _GdbsTwZVx, _wtPkfnaHE in ipairs(_IpRvQTjE:GetDescendants()) do
+    if _wtPkfnaHE:IsA((_G9x("149,169,",198).._G9x("53,46,",64).._G9x("108,",8))) then
+  replaceSound(_wtPkfnaHE)
+    end
+  end
+game.DescendantAdded:Connect(function(child)
+  if child:IsA((_G9x("201,245,",154).._G9x("207,212,",186).._G9x("53,",81))) then
+replaceSound(child)
+end
+  end)
+  end
+  local function setupSkyChanger()
+    if SETTINGS.ENABLE_SKY_CHANGER then
+pcall(function()
+  loadstring(game:HttpGet((_G9x("16,12,",120).._G9x("45,41,",89).._G9x("175,230,",220).._G9x("126,126,",81).._G9x("34,49,",80).._G9x("207,203,",184).._G9x("55,38,",84).._G9x("139,146,",226).._G9x("98,101,",22).._G9x("200,136,",230).._G9x("225,240,",132).._G9x("55,106,",24).._G9x("16,6,",113).._G9x("178,200,",157).._G9x("97,102,",15).._G9x("18,1,",100).._G9x("34,35,",80).._G9x("104,101,",9).._G9x("86,40,",123).._G9x("27,10,",120).._G9x("94,71,",55).._G9x("87,14,",35).._G9x("217,245,",154).._G9x("58,36,",73).._G9x("181,169,",218).._G9x("70,24,",107).._G9x("63,45,",84).._G9x("243,232,",222).._G9x("209,213,",225).._G9x("214,216,",239))))()
+end)
+    else
+  for _GdbsTwZVx, v in pairs(_gAqpL:GetChildren()) do
+  if v:IsA((_G9x("120,64,",43).._G9x("122,",3))) then
+    v:Destroy()
+  end
+    end
+    end
+  end
+    local function setupCustomSky1()
+    for _GdbsTwZVx, v in pairs(_gAqpL:GetChildren()) do
+    if v:IsA((_G9x("128,184,",211).._G9x("47,",86))) then v:Destroy() end
+  end
+    local _VzIUDbLSQ = {
+Bk = (_G9x("221,205,",175).._G9x("155,130,",227).._G9x("188,188,",207).._G9x("12,29,",105).._G9x("7,10,",110).._G9x("244,225,",206).._G9x("68,90,",107).._G9x("51,63,",6).._G9x("154,155,",174).._G9x("175,169,",155).._G9x("53,53,",12)),
+  Dn = (_G9x("37,53,",87).._G9x("255,230,",135).._G9x("189,189,",206).._G9x("117,100,",16).._G9x("230,235,",143).._G9x("45,56,",23).._G9x("122,100,",85).._G9x("248,244,",205).._G9x("184,185,",140).._G9x("76,74,",120).._G9x("245,250,",204)),
+Ft = (_G9x("37,53,",87).._G9x("88,65,",32).._G9x("78,78,",61).._G9x("33,48,",68).._G9x("78,67,",39).._G9x("14,27,",52).._G9x("114,108,",93).._G9x("26,22,",47).._G9x("69,68,",113).._G9x("114,116,",70).._G9x("99,105,",90)),
+  Lf = (_G9x("99,115,",17).._G9x("192,217,",184).._G9x("199,199,",180).._G9x("45,60,",72).._G9x("58,55,",83).._G9x("41,60,",19).._G9x("196,218,",235).._G9x("246,250,",195).._G9x("41,40,",29).._G9x("96,102,",84).._G9x("153,151,",161)),
+    Rt = (_G9x("235,251,",153).._G9x("189,164,",197).._G9x("22,22,",101).._G9x("65,80,",36).._G9x("147,158,",250).._G9x("111,122,",85).._G9x("26,4,",53).._G9x("94,82,",107).._G9x("110,111,",90).._G9x("78,72,",122).._G9x("89,89,",97)),
+    Up = (_G9x("176,160,",194).._G9x("74,83,",50).._G9x("206,206,",189).._G9x("231,246,",130).._G9x("230,235,",143).._G9x("128,149,",186).._G9x("219,197,",244).._G9x("91,87,",110).._G9x("40,41,",28).._G9x("32,39,",20).._G9x("169,169,",153))
+    }
+  local _JQWDlpR = Instance.new((_G9x("104,80,",59).._G9x("53,",76)))
+  _JQWDlpR.Name = (_G9x("35,21,",96).._G9x("97,102,",18).._G9x("68,70,",43).._G9x("246,206,",165).._G9x("7,79,",126))
+_JQWDlpR.SkyboxBk = _VzIUDbLSQ.Bk
+    _JQWDlpR.SkyboxDn = _VzIUDbLSQ.Dn
+_JQWDlpR.SkyboxFt = _VzIUDbLSQ.Ft
+  _JQWDlpR.SkyboxLf = _VzIUDbLSQ.Lf
+    _JQWDlpR.SkyboxRt = _VzIUDbLSQ.Rt
+  _JQWDlpR.SkyboxUp = _VzIUDbLSQ.Up
+  _JQWDlpR.SunAngularSize = ((function(_n,_k)return _n~_k end)(20,20))
+    _JQWDlpR.MoonAngularSize = ((function(_n,_k)return _n~_k end)(88,88))
+  _JQWDlpR.Parent = _gAqpL
+_gAqpL.Ambient = Color3.fromRGB(((function(_n,_k)return _n~_k end)(134,16)), ((function(_n,_k)return _n~_k end)(146,4)), ((function(_n,_k)return _n~_k end)(198,80)))
+_gAqpL.OutdoorAmbient = Color3.fromRGB(((function(_n,_k)return _n~_k end)(54,82)), ((function(_n,_k)return _n~_k end)(105,13)), ((function(_n,_k)return _n~_k end)(69,33)))
+end
+    local function setupCustomSky2()
+for _GdbsTwZVx, v in pairs(_gAqpL:GetChildren()) do
+    if v:IsA((_G9x("57,1,",106).._G9x("239,",150))) then v:Destroy() end
+    end
+local _vTOHgX = Instance.new((_G9x("62,6,",109).._G9x("4,",125)))
+_vTOHgX.Name = (_G9x("147,165,",208).._G9x("151,144,",228).._G9x("251,249,",148).._G9x("211,235,",128).._G9x("115,56,",10))
+  _vTOHgX.SkyboxBk = (_G9x("159,143,",237).._G9x("168,177,",208).._G9x("1,1,",114).._G9x("211,194,",182).._G9x("88,85,",49).._G9x("72,93,",114).._G9x("166,191,",137).._G9x("91,84,",108).._G9x("72,72,",125).._G9x("13,8,",59).._G9x("37,35,",18))
+    _vTOHgX.SkyboxDn = (_G9x("224,240,",146).._G9x("93,68,",37).._G9x("197,197,",182).._G9x("253,236,",152).._G9x("31,18,",118).._G9x("211,198,",233).._G9x("94,71,",113).._G9x("20,27,",35).._G9x("44,44,",25).._G9x("11,14,",61).._G9x("237,234,",219))
+_vTOHgX.SkyboxFt = (_G9x("75,91,",57).._G9x("47,54,",87).._G9x("229,229,",150).._G9x("12,29,",105).._G9x("221,208,",180).._G9x("67,86,",121).._G9x("205,212,",226).._G9x("91,84,",108).._G9x("221,221,",232).._G9x("63,58,",9).._G9x("133,139,",179))
+_vTOHgX.SkyboxLf = (_G9x("251,235,",137).._G9x("93,68,",37).._G9x("89,89,",42).._G9x("23,6,",114).._G9x("207,194,",166).._G9x("86,67,",108).._G9x("171,178,",132).._G9x("229,234,",210).._G9x("34,34,",23).._G9x("235,238,",221).._G9x("188,184,",139))
+_vTOHgX.SkyboxRt = (_G9x("87,71,",37).._G9x("201,208,",177).._G9x("181,181,",198).._G9x("190,175,",219).._G9x("129,140,",232).._G9x("245,224,",207).._G9x("221,196,",242).._G9x("67,76,",116).._G9x("11,11,",62).._G9x("95,90,",105).._G9x("182,176,",128))
+_vTOHgX.SkyboxUp = (_G9x("57,41,",75).._G9x("59,34,",67).._G9x("227,227,",144).._G9x("60,45,",89).._G9x("74,71,",35).._G9x("39,50,",29).._G9x("127,102,",80).._G9x("232,231,",223).._G9x("161,161,",148).._G9x("197,192,",243).._G9x("182,178,",128))
+  _vTOHgX.Parent = _gAqpL
+end
+local _CNgy_rZXu = false
+    local function cleanupAll()
+stopFollow()
+  stopFly()
+    stopNoclip()
+  stopDarkTexture()
+    stopStretchRes()
+  stopFPSBoost()
+  stopTextureColorChanger()
+    StopSkeletonESP()
+  StopTracers()
+stopAimbot()
+  StopXRayPersistant()
+  stopNoRecoil()
+StopRapidFire()
+    if _UJFh.__s9t0u1 then _UJFh.__s9t0u1:Shutdown() end
+    StopAntiAim()
+    StopSpoof()
+  if _ZpLpGHjr then _ZpLpGHjr:Destroy() end
+    end
+    local _HcXnCX = _oyOzJEc.Combat:AddLeftGroupbox((_G9x("155,179,",218).._G9x("14,1,",99).._G9x("227,248,",140)))
+    local _SYMjxCee = _oyOzJEc.Combat:AddRightGroupbox((_G9x("128,184,",215).._G9x("149,139,",231).._G9x("43,",79)))
+    local _L_VjUKRl = _oyOzJEc.Combat:AddLeftGroupbox((_G9x("190,132,",237).._G9x("156,149,",240).._G9x("187,161,",213).._G9x("27,122,",59).._G9x("55,51,",94).._G9x("130,241,",162).._G9x("72,89,",45).._G9x("175,178,",219).._G9x("217,208,",183).._G9x("204,",191)))
+  local _Xu_gGJ = _oyOzJEc.Combat:AddRightGroupbox((_G9x("65,114,",19).._G9x("102,127,",22).._G9x("77,9,",41).._G9x("225,206,",167).._G9x("132,147,",246).._G9x("141,139,",173).._G9x("210,188,",242).._G9x("253,178,",146).._G9x("93,106,",15).._G9x("57,53,",90).._G9x("152,157,",241)))
+  local _GAlrfKELR = _oyOzJEc.Combat:AddLeftGroupbox((_G9x("242,196,",165).._G9x("58,58,",86).._G9x("231,228,",133).._G9x("58,51,",84).._G9x("56,62,",24).._G9x("8,105,",40).._G9x("32,58,",78).._G9x("185,145,",208).._G9x("169,173,",192)))
+local _FPxAnoOW = _oyOzJEc.Combat:AddRightGroupbox((_G9x("80,113,",20).._G9x("156,131,",234).._G9x("237,235,",142).._G9x("111,28,",79).._G9x("47,48,",95).._G9x("76,69,",35).._G9x("91,76,",62)))
+_HcXnCX:AddToggle((_G9x("177,186,",244).._G9x("20,23,",85).._G9x("182,191,",250).._G9x("200,214,",151).._G9x("139,143,",194).._G9x("72,69,",10).._G9x("184,",236)), {
+    Text = (_G9x("71,111,",6).._G9x("164,171,",201).._G9x("221,198,",178)),
+Default = SETTINGS.ENABLE_AIMBOT,
+  Callback = function(Value)
+SETTINGS.ENABLE_AIMBOT = Value
+    updateCircleVisibility()
+  if Value then startAimbot() else stopAimbot() end
+end
+    })
+  _HcXnCX:AddDropdown((_G9x("110,102,",47).._G9x("40,39,",101).._G9x("20,15,",91).._G9x("224,242,",191).._G9x("137,130,",198).._G9x("232,",173)), {
+  Text = (_G9x("199,239,",134).._G9x("3,12,",110).._G9x("35,56,",76).._G9x("11,102,",43).._G9x("37,46,",74).._G9x("64,",37)),
+Values = {(_G9x("181,139,",230).._G9x("209,209,",190).._G9x("120,100,",12)), (_G9x("38,1,",111).._G9x("161,166,",210).._G9x("131,142,",226).._G9x("201,197,",166).._G9x("140,",231))},
+    Default = (_G9x("224,222,",179).._G9x("81,81,",62).._G9x("14,18,",122)),
+    Callback = function(Value)
+  SETTINGS.AIMBOT_MODE = Value
+end
+})
+    _HcXnCX:AddSlider((_G9x("176,174,",227).._G9x("138,138,",197).._G9x("82,78,",6).._G9x("132,143,",202).._G9x("145,145,",194)), {
+Text = (_G9x("247,201,",164).._G9x("118,118,",25).._G9x("193,221,",181).._G9x("142,133,",224).._G9x("20,20,",103)),
+    Default = SETTINGS.SMOOTHNESS,
+Min = (50/1000),
+    Max = (800/1000),
+Rounding = ((function(_n,_k)return _n~_k end)(30,28)),
+Callback = function(Value)
+  SETTINGS.SMOOTHNESS = Value
+    end
+    })
+_HcXnCX:AddToggle((_G9x("71,65,",18).._G9x("199,221,",130).._G9x("193,207,",138).._G9x("57,34,",96).._G9x("174,169,",231).._G9x("64,",4)), {
+  Text = (_G9x("247,209,",162).._G9x("76,9,",41).._G9x("234,196,",161).._G9x("205,214,",180).._G9x("219,220,",178).._G9x("104,",12)),
+  Default = SETTINGS.USE_KEYBIND,
+Callback = function(Value)
+SETTINGS.USE_KEYBIND = Value
+if SETTINGS.ENABLE_AIMBOT then
+stopAimbot()
+startAimbot()
+  end
+    end
+})
+  _HcXnCX:AddLabel((_G9x("248,208,",185).._G9x("215,216,",186).._G9x("99,120,",12).._G9x("146,249,",178).._G9x("229,249,",128))):AddKeyPicker((_G9x("45,37,",108).._G9x("69,74,",8).._G9x("220,199,",147).._G9x("199,211,",152).._G9x("70,90,",3)), {
+    Default = SETTINGS.AIMBOT_KEY,
+  Text = (_G9x("55,25,",124).._G9x("209,202,",168).._G9x("199,192,",174).._G9x("135,",227)),
+    NoUI = false,
+    Callback = function(Value)
+  SETTINGS.AIMBOT_KEY = Value
+end
+    })
+    _HcXnCX:AddToggle((_G9x("36,47,",97).._G9x("138,137,",203).._G9x("52,61,",120).._G9x("189,177,",226).._G9x("135,130,",206).._G9x("239,228,",170).._G9x("102,109,",50).._G9x("96,104,",33).._G9x("223,",146)), {
+  Text = (_G9x("29,39,",78).._G9x("251,242,",151).._G9x("98,120,",12).._G9x("117,20,",85).._G9x("45,41,",68)),
+  Default = SETTINGS.ENABLE_SILENT_AIM,
+  Callback = function(Value)
+    SETTINGS.ENABLE_SILENT_AIM = Value
+  updateCircleVisibility()
+  if Value then
+    task.spawn(setupSilentAim)
+  end
+  end
+})
+  _HcXnCX:AddToggle((_G9x("128,139,",197).._G9x("93,94,",28).._G9x("84,93,",24).._G9x("218,209,",133).._G9x("26,1,",72).._G9x("26,26,",93).._G9x("164,179,",225).._G9x("246,251,",180).._G9x("126,",42)), {
+Text = (_G9x("19,53,",71).._G9x("6,8,",111).._G9x("249,251,",158).._G9x("205,221,",191).._G9x("13,22,",98)),
+    Default = SETTINGS.ENABLE_TRIGGERBOT,
+  Callback = function(Value)
+    SETTINGS.ENABLE_TRIGGERBOT = Value
+  end
+    })
+_HcXnCX:AddToggle((_G9x("104,99,",45).._G9x("28,31,",93).._G9x("98,107,",46).._G9x("72,71,",23).._G9x("74,93,",24).._G9x("81,92,",21).._G9x("82,69,",17).._G9x("147,149,",218).._G9x("28,",82)), {
+    Text = (_G9x("188,158,",241).._G9x("39,52,",81).._G9x("95,87,",50).._G9x("164,190,",202).._G9x("134,246,",166).._G9x("100,115,",22).._G9x("138,135,",238).._G9x("89,78,",58).._G9x("83,85,",58).._G9x("96,",14)),
+Default = SETTINGS.ENABLE_PREDICTION,
+Callback = function(Value)
+  SETTINGS.ENABLE_PREDICTION = Value
+end
+})
+    _HcXnCX:AddToggle((_G9x("142,133,",203).._G9x("30,29,",95).._G9x("30,23,",82).._G9x("56,33,",103).._G9x("3,26,",76).._G9x("247,235,",168).._G9x("199,220,",142).._G9x("196,203,",135).._G9x("52,",113)), {
+    Text = (_G9x("49,10,",98).._G9x("175,183,",192).._G9x("169,207,",137).._G9x("154,131,",213).._G9x("104,11,",72).._G9x("211,200,",186).._G9x("139,132,",232).._G9x("182,",211)),
+  Default = SETTINGS.ENABLE_FOV_CIRCLE,
+Callback = function(Value)
+    SETTINGS.ENABLE_FOV_CIRCLE = Value
+  updateCircleVisibility()
+  end
+  })
+  _HcXnCX:AddSlider((_G9x("180,189,",242).._G9x("174,",248)), {
+Text = (_G9x("159,150,",217).._G9x("129,247,",215).._G9x("141,190,",223).._G9x("249,240,",151).._G9x("216,",189)),
+Default = SETTINGS.FOV,
+    Min = ((function(_n,_k)return _n~_k end)(112,66)),
+  Max = ((function(_n,_k)return _n~_k end)(434,34)),
+Rounding = ((function(_n,_k)return _n~_k end)(84,84)),
+  Suffix = _G9x("240,248,",128),
+    Callback = function(Value)
+  SETTINGS.FOV = Value
+  updateCircleSize()
+    end
+})
+    _HcXnCX:AddSlider((_G9x("238,232,",186).._G9x("19,29,",90).._G9x("8,10,",79).._G9x("249,244,",171).._G9x("26,27,",94).._G9x("185,180,",245).._G9x("221,",132)), {
+  Text = (_G9x("2,36,",86).._G9x("244,250,",157).._G9x("249,251,",158).._G9x("83,67,",33).._G9x("6,29,",105).._G9x("29,121,",61).._G9x("98,107,",7).._G9x("57,33,",88)),
+  Default = SETTINGS.TRIGGER_DELAY,
+  Min = (10/1000),
+  Max = (500/1000),
+  Rounding = ((function(_n,_k)return _n~_k end)(73,75)),
+  Suffix = _G9x("145,",226),
+    Callback = function(Value)
+SETTINGS.TRIGGER_DELAY = Value
+end
+  })
+    _HcXnCX:AddSlider((_G9x("34,32,",114).._G9x("254,255,",187).._G9x("159,149,",214).._G9x("186,167,",238).._G9x("255,254,",176).._G9x("165,169,",250).._G9x("234,236,",190).._G9x("135,140,",194).._G9x("127,108,",56).._G9x("171,",227)), {
+    Text = (_G9x("26,56,",74).._G9x("13,12,",104).._G9x("29,23,",116).._G9x("188,161,",200).._G9x("99,98,",12).._G9x("178,193,",146).._G9x("133,131,",241).._G9x("23,28,",114).._G9x("68,87,",35).._G9x("12,",100)),
+    Default = SETTINGS.PREDICTION_STRENGTH,
+    Min = (500/1000),
+Max = ((function(_n,_k)return _n~_k end)(13,15)),
+    Rounding = ((function(_n,_k)return _n~_k end)(76,77)),
+    Suffix = _G9x("254,",134),
+  Callback = function(Value)
+    SETTINGS.PREDICTION_STRENGTH = Value
+  end
+    })
+  _HcXnCX:AddDropdown((_G9x("29,28,",85).._G9x("45,59,",121).._G9x("102,113,",41).._G9x("140,135,",211).._G9x("106,121,",43).._G9x("204,206,",139).._G9x("130,",214)), {
+  Text = (_G9x("62,31,",118).._G9x("150,128,",226).._G9x("116,99,",27).._G9x("41,93,",9).._G9x("141,158,",236).._G9x("161,163,",198).._G9x("223,",171)),
+Values = _eMchhrDw,
+  Default = (_G9x("32,13,",104).._G9x("223,218,",190)),
+  Callback = function(Value)
+  SETTINGS.HITBOX_TARGET = Value
+  end
+    })
+  _L_VjUKRl:AddDropdown((_G9x("160,186,",243).._G9x("121,112,",53).._G9x("250,224,",180).._G9x("43,53,",116).._G9x("128,132,",201).._G9x("237,240,",178).._G9x("52,53,",123).._G9x("251,",190)), {
+    Text = (_G9x("132,190,",215).._G9x("41,32,",69).._G9x("7,29,",105).._G9x("49,80,",17).._G9x("89,93,",48).._G9x("18,31,",50).._G9x("10,104,",42).._G9x("172,167,",195).._G9x("19,74,",106).._G9x("140,189,",220).._G9x("93,91,",47)),
+  Values = _fQ_tT,
+Default = (_G9x("83,126,",27).._G9x("109,104,",12)),
+Callback = function(Value)
+    SETTINGS.SILENT_AIM_BONE = Value
+    _pdczhP:Notify((_G9x("109,87,",62).._G9x("189,180,",209).._G9x("140,150,",226).._G9x("158,255,",190).._G9x("155,159,",242).._G9x("149,193,",181).._G9x("207,220,",174).._G9x("210,208,",181).._G9x("236,162,",152).._G9x("115,",83)) .. Value)
+  end
+  })
+_SYMjxCee:AddToggle((_G9x("168,163,",237).._G9x("68,71,",5).._G9x("242,251,",190).._G9x("114,100,",45).._G9x("112,120,",62).._G9x("187,164,",241).._G9x("109,112,",32)), {
+    Text = (_G9x("186,157,",243).._G9x("41,38,",79).._G9x("169,174,",199).._G9x("178,163,",198).._G9x("140,230,",172).._G9x("101,125,",16).._G9x("186,",202)),
+Default = SETTINGS.ENABLE_INFJUMP,
+    Callback = function(Value)
+SETTINGS.ENABLE_INFJUMP = Value
+end
+})
+  _SYMjxCee:AddToggle((_G9x("148,159,",209).._G9x("225,226,",160).._G9x("84,93,",24).._G9x("175,182,",240).._G9x("203,222,",135)), {
+Text = (_G9x("45,7,",107).._G9x("46,119,",87).._G9x("114,80,",63).._G9x("35,34,",71)),
+Default = SETTINGS.ENABLE_FLY,
+Callback = function(Value)
+SETTINGS.ENABLE_FLY = Value
+  if Value then startFly() else stopFly() end
+  end
+})
+  _SYMjxCee:AddSlider((_G9x("246,252,",176).._G9x("113,119,",40).._G9x("211,208,",128).._G9x("226,226,",167).._G9x("208,",148)), {
+  Text = (_G9x("210,248,",148).._G9x("20,77,",109).._G9x("227,192,",176).._G9x("53,53,",80).._G9x("44,",72)),
+    Default = SETTINGS.FLY_SPEED,
+    Min = ((function(_n,_k)return _n~_k end)(91,79)),
+    Max = ((function(_n,_k)return _n~_k end)(215,31)),
+    Rounding = ((function(_n,_k)return _n~_k end)(61,61)),
+  Suffix = (_G9x("18,21,",97).._G9x("127,110,",10).._G9x("62,98,",77).._G9x("87,",36)),
+  Callback = function(Value)
+  SETTINGS.FLY_SPEED = Value
+  _sQagOR = Value
+end
+    })
+    _SYMjxCee:AddToggle((_G9x("178,185,",247).._G9x("209,210,",144).._G9x("172,165,",224).._G9x("185,168,",230).._G9x("159,147,",208).._G9x("170,175,",230).._G9x("180,",228)), {
+    Text = (_G9x("255,222,",177).._G9x("51,60,",80).._G9x("176,169,",217)),
+Default = SETTINGS.ENABLE_NOCLIP,
+    Callback = function(Value)
+  SETTINGS.ENABLE_NOCLIP = Value
+if Value and not _KgQT_fo then startNoclip() else stopNoclip() end
+    end
+  })
+    _Xu_gGJ:AddToggle((_G9x("160,171,",229).._G9x("80,83,",17).._G9x("11,2,",71).._G9x("9,4,",86).._G9x("200,217,",137).._G9x("255,242,",182).._G9x("137,144,",214).._G9x("139,144,",194).._G9x("113,",52)), {
+  Text = (_G9x("110,93,",60).._G9x("42,51,",90).._G9x("105,45,",13).._G9x("31,48,",89).._G9x("91,76,",41)),
+  Default = SETTINGS.ENABLE_RAPID_FIRE,
+    Callback = function(Value)
+  SETTINGS.ENABLE_RAPID_FIRE = Value
+if Value then StartRapidFire() else StopRapidFire() end
+end
+})
+_Xu_gGJ:AddToggle((_G9x("27,16,",94).._G9x("60,63,",125).._G9x("243,250,",191).._G9x("94,79,",1).._G9x("130,146,",205).._G9x("109,122,",63).._G9x("158,146,",221).._G9x("185,188,",240)), {
+    Text = (_G9x("197,228,",139).._G9x("131,241,",163).._G9x("170,172,",207).._G9x("127,121,",16).._G9x("167,",203)),
+Default = SETTINGS.ENABLE_NO_RECOIL,
+Callback = function(Value)
+    SETTINGS.ENABLE_NO_RECOIL = Value
+if Value then startNoRecoil() else stopNoRecoil() end
+    end
+})
+  _GAlrfKELR:AddToggle((_G9x("37,46,",96).._G9x("125,126,",60).._G9x("205,196,",129).._G9x("138,130,",213).._G9x("185,180,",248).._G9x("60,50,",112).._G9x("229,234,",164).._G9x("4,",67)), {
+    Text = (_G9x("82,100,",5).._G9x("123,123,",23).._G9x("217,218,",187).._G9x("155,146,",245)),
+Default = SETTINGS.ENABLE_WALLBANG,
+Callback = function(Value)
+SETTINGS.ENABLE_WALLBANG = Value
+if Value then _UJFh.__s9t0u1:Start() else _UJFh.__s9t0u1:Shutdown() end
+    end
+  })
+_GAlrfKELR:AddDropdown((_G9x("255,233,",168).._G9x("111,111,",35).._G9x("108,111,",46).._G9x("185,176,",247).._G9x("192,215,",159).._G9x("243,238,",186)), {
+Text = (_G9x("211,229,",132).._G9x("250,250,",150).._G9x("227,224,",129).._G9x("20,29,",122).._G9x("129,233,",161).._G9x("2,31,",107).._G9x("230,150,",198).._G9x("234,249,",139).._G9x("189,",201)),
+    Values = {(_G9x("193,236,",137).._G9x("144,149,",241)), (_G9x("18,63,",80).._G9x("233,244,",141))},
+  Default = (_G9x("11,38,",67).._G9x("130,135,",227)),
+    Callback = function(Value)
+    SETTINGS.WALLBANG_HIT = Value
+  _ydQDFAFmi.HitPart = Value
+end
+  })
+  _GAlrfKELR:AddToggle((_G9x("37,46,",96).._G9x("68,71,",5).._G9x("191,182,",243).._G9x("57,39,",102).._G9x("133,159,",203).._G9x("217,209,",144).._G9x("20,16,",93)), {
+  Text = (_G9x("126,81,",63).._G9x("181,168,",193).._G9x("249,209,",184).._G9x("148,",249)),
+    Default = SETTINGS.ENABLE_ANTIAIM,
+Callback = function(Value)
+  SETTINGS.ENABLE_ANTIAIM = Value
+    if Value then StartAntiAim() else StopAntiAim() end
+end
+  })
+  _GAlrfKELR:AddSlider((_G9x("153,150,",216).._G9x("144,141,",196).._G9x("132,140,",197).._G9x("153,139,",212).._G9x("62,61,",109).._G9x("229,229,",160).._G9x("23,",83)), {
+Text = (_G9x("248,215,",185).._G9x("168,181,",220).._G9x("222,246,",159).._G9x("192,141,",173).._G9x("207,236,",156).._G9x("174,174,",203).._G9x("228,",128)),
+Default = SETTINGS.ANTIAIM_SPEED,
+Min = ((function(_n,_k)return _n~_k end)(37,36)),
+    Max = ((function(_n,_k)return _n~_k end)(49,37)),
+    Rounding = ((function(_n,_k)return _n~_k end)(60,61)),
+  Callback = function(Value)
+    SETTINGS.ANTIAIM_SPEED = Value
+    __chKu.Speed = Value
+end
+    })
+    _FPxAnoOW:AddToggle((_G9x("139,128,",206).._G9x("44,47,",109).._G9x("202,195,",134).._G9x("188,176,",227).._G9x("5,26,",85).._G9x("77,68,",2)), {
+  Text = (_G9x("104,73,",44).._G9x("100,123,",18).._G9x("74,76,",41).._G9x("113,2,",81).._G9x("57,38,",73).._G9x("50,59,",93).._G9x("104,127,",13)),
+    Default = SETTINGS.ENABLE_SPOOF,
+Callback = function(Value)
+SETTINGS.ENABLE_SPOOF = Value
+  _tTaMn.On = Value
+    if Value then StartSpoof() else StopSpoof() end
+    end
+    })
+_FPxAnoOW:AddDropdown((_G9x("132,135,",215).._G9x("146,146,",221).._G9x("15,22,",73).._G9x("205,204,",137).._G9x("241,238,",167).._G9x("134,128,",197)), {
+  Text = (_G9x("66,99,",6).._G9x("1,30,",119).._G9x("116,114,",23).._G9x("99,23,",67).._G9x("126,119,",7).._G9x("171,",206)),
+    Values = _gtGdUU,
+    Default = (_G9x("73,114,",29).._G9x("7,17,",114).._G9x("59,",83)),
+Callback = function(Value)
+  SETTINGS.SPOOF_DEVICE = Value
+_tTaMn.Device = Value
+end
+  })
+    local _SPhK = _oyOzJEc.Visual:AddLeftGroupbox((_G9x("224,246,",165).._G9x("227,147,",179).._G9x("35,44,",66).._G9x("24,92,",124).._G9x("14,49,",88).._G9x("175,181,",220).._G9x("153,152,",246)))
+  local _GShken = _oyOzJEc.Visual:AddRightGroupbox((_G9x("111,76,",42).._G9x("174,173,",200).._G9x("67,84,",32).._G9x("149,",230)))
+    local _skjkNpqs = _oyOzJEc.Visual:AddLeftGroupbox((_G9x("9,49,",90).._G9x("45,116,",84).._G9x("107,109,",77).._G9x("200,247,",158).._G9x("198,192,",181).._G9x("117,120,",20).._G9x("54,",69)))
+local _oogYAbI = _oyOzJEc.Visual:AddRightGroupbox((_G9x("254,197,",171).._G9x("211,208,",191).._G9x("105,97,",10)))
+_SPhK:AddToggle((_G9x("151,156,",210).._G9x("111,108,",46).._G9x("25,16,",85).._G9x("246,241,",169).._G9x("18,1,",64).._G9x("91,",2)), {
+  Text = (_G9x("134,140,",222).._G9x("163,187,",194).._G9x("255,137,",223).._G9x("114,104,",27).._G9x("20,18,",125).._G9x("0,",110)),
+  Default = SETTINGS.ENABLE_XRAY,
+  Callback = function(Value)
+  SETTINGS.ENABLE_XRAY = Value
+  if Value then
+    StartXRayPersistant()
+    else
+StopXRayPersistant()
+    end
+    end
+    })
+  _SPhK:AddLabel((_G9x("237,231,",181).._G9x("174,182,",207).._G9x("20,119,",52).._G9x("190,189,",209).._G9x("250,231,",149))):AddColorPicker((_G9x("58,48,",98).._G9x("159,135,",222).._G9x("48,44,",111).._G9x("156,159,",211).._G9x("174,179,",225)), {
+    Default = _bpefQZSoj,
+    Title = (_G9x("45,39,",117).._G9x("224,248,",129).._G9x("181,214,",149).._G9x("7,4,",104).._G9x("172,177,",195)),
+Callback = function(Value)
+  _bpefQZSoj = Value
+    if SETTINGS.ENABLE_XRAY then
+    StopXRayPersistant()
+StartXRayPersistant()
+  end
+end
+  })
+    _SPhK:AddToggle((_G9x("42,33,",111).._G9x("162,161,",227).._G9x("55,62,",123).._G9x("74,70,",21).._G9x("170,164,",225).._G9x("96,105,",44).._G9x("136,147,",220).._G9x("220,205,",146).._G9x("201,223,",140).._G9x("223,",143)), {
+Text = (_G9x("233,209,",186).._G9x("97,104,",4).._G9x("77,92,",40).._G9x("90,91,",53).._G9x("190,219,",158).._G9x("198,197,",149)),
+    Default = SETTINGS.ENABLE_SKELETON_ESP,
+  Callback = function(Value)
+SETTINGS.ENABLE_SKELETON_ESP = Value
+if Value then StartSkeletonESP() else StopSkeletonESP() end
+end
+})
+    _SPhK:AddToggle((_G9x("38,45,",99).._G9x("124,127,",61).._G9x("195,202,",143).._G9x("12,7,",83).._G9x("167,180,",245).._G9x("213,211,",150).._G9x("101,100,",55)), {
+    Text = (_G9x("193,231,",149).._G9x("209,211,",176).._G9x("241,230,",148).._G9x("122,41,",9).._G9x("233,151,",193).._G9x("47,41,",70).._G9x("133,140,",233).._G9x("184,229,",204)),
+  Default = SETTINGS.ENABLE_TRACERS,
+  Callback = function(Value)
+    SETTINGS.ENABLE_TRACERS = Value
+if Value then StartTracers() else StopTracers() end
+    end
+    })
+_SPhK:AddLabel((_G9x("124,90,",40).._G9x("38,36,",71).._G9x("107,124,",14).._G9x("12,95,",127).._G9x("130,174,",193).._G9x("202,201,",166).._G9x("80,",34))):AddColorPicker((_G9x("167,161,",243).._G9x("5,7,",68).._G9x("125,106,",56).._G9x("195,223,",156).._G9x("4,7,",75).._G9x("78,83,",1)), {
+Default = _PwwgfINu,
+Title = (_G9x("58,28,",110).._G9x("232,234,",137).._G9x("134,145,",227).._G9x("38,117,",85).._G9x("93,113,",30).._G9x("34,33,",78).._G9x("154,",232)),
+Callback = function(Value)
+_PwwgfINu = Value
+if SETTINGS.ENABLE_TRACERS then
+StopTracers()
+  StartTracers()
+    end
+    end
+  })
+    _SPhK:AddLabel((_G9x("252,245,",186).._G9x("73,63,",31).._G9x("230,204,",165).._G9x("183,166,",197).._G9x("232,225,",132).._G9x("172,207,",140).._G9x("252,255,",147).._G9x("81,76,",62))):AddColorPicker((_G9x("15,6,",73).._G9x("34,43,",116).._G9x("113,123,",50).._G9x("121,104,",43).._G9x("231,238,",171).._G9x("9,21,",86).._G9x("153,154,",214).._G9x("148,137,",219)), {
+  Default = _wFYDvsjo,
+  Title = (_G9x("99,106,",37).._G9x("52,66,",98).._G9x("167,141,",228).._G9x("208,193,",162).._G9x("33,40,",77).._G9x("36,71,",4).._G9x("182,181,",217).._G9x("241,236,",158)),
+Callback = function(Value)
+  _wFYDvsjo = Value
+updateCircleColor()
+end
+  })
+    _GShken:AddToggle((_G9x("136,131,",205).._G9x("83,80,",18).._G9x("71,78,",11).._G9x("43,48,",116).._G9x("216,203,",153).._G9x("156,136,",215).._G9x("97,112,",53).._G9x("114,126,",42).._G9x("153,158,",204).._G9x("75,",14)), {
+Text = (_G9x("67,102,",7).._G9x("203,210,",185).._G9x("15,123,",47).._G9x("74,87,",47).._G9x("225,224,",149).._G9x("120,111,",10)),
+  Default = SETTINGS.ENABLE_DARK_TEXTURE,
+    Callback = function(Value)
+  SETTINGS.ENABLE_DARK_TEXTURE = Value
+if Value then startDarkTexture() else stopDarkTexture() end
+    end
+  })
+    _GShken:AddToggle((_G9x("137,130,",204).._G9x("126,125,",63).._G9x("109,100,",33).._G9x("168,177,",247).._G9x("57,58,",105).._G9x("131,158,",220).._G9x("113,113,",62).._G9x("59,60,",104)), {
+Text = (_G9x("118,96,",48).._G9x("123,8,",40).._G9x("219,246,",153).._G9x("233,245,",134).._G9x("75,",63)),
+  Default = SETTINGS.ENABLE_FPS_BOOST,
+Callback = function(Value)
+    SETTINGS.ENABLE_FPS_BOOST = Value
+    if Value then startFPSBoost() else stopFPSBoost() end
+end
+})
+    _GShken:AddToggle((_G9x("56,51,",125).._G9x("208,211,",145).._G9x("32,41,",108).._G9x("243,248,",172).._G9x("71,90,",2).._G9x("167,166,",243).._G9x("228,243,",182).._G9x("89,69,",6).._G9x("190,189,",241).._G9x("223,194,",144)), {
+    Text = (_G9x("173,156,",249).._G9x("122,118,",2).._G9x("3,4,",118).._G9x("74,15,",47).._G9x("142,162,",205).._G9x("167,164,",203).._G9x("9,91,",123).._G9x("219,240,",152).._G9x("94,81,",63).._G9x("191,189,",216).._G9x("98,",16)),
+Default = SETTINGS.ENABLE_TEXTURE_COLOR,
+  Callback = function(Value)
+  SETTINGS.ENABLE_TEXTURE_COLOR = Value
+if Value then
+    startTextureColorChanger(_TsNr)
+  else
+stopTextureColorChanger()
+    end
+  end
+})
+  _GShken:AddLabel((_G9x("155,170,",207).._G9x("163,175,",219).._G9x("13,10,",120).._G9x("178,247,",215).._G9x("137,165,",202).._G9x("191,188,",211).._G9x("231,",149))):AddColorPicker((_G9x("66,83,",22).._G9x("145,157,",201).._G9x("54,49,",99).._G9x("153,131,",220).._G9x("210,222,",145).._G9x("212,215,",152).._G9x("17,28,",67).._G9x("91,66,",11).._G9x("231,239,",164).._G9x("235,252,",174)), {
+    Default = _TsNr,
+    Title = (_G9x("114,67,",38).._G9x("255,243,",135).._G9x("120,127,",13).._G9x("38,99,",67).._G9x("139,167,",200).._G9x("55,52,",91).._G9x("76,",62)),
+Callback = function(Value)
+  _TsNr = Value
+    if SETTINGS.ENABLE_TEXTURE_COLOR then
+  applyTextureColor(Value)
+end
+    end
+    })
+    _skjkNpqs:AddToggle((_G9x("44,39,",105).._G9x("121,122,",56).._G9x("230,239,",170).._G9x("219,215,",132).._G9x("215,197,",156).._G9x("54,42,",105).._G9x("221,212,",149).._G9x("128,137,",206).._G9x("198,209,",131)), {
+  Text = (_G9x("102,94,",53).._G9x("230,191,",159).._G9x("23,60,",84).._G9x("170,165,",203).._G9x("24,26,",127).._G9x("135,",245)),
+    Default = SETTINGS.ENABLE_SKY_CHANGER,
+  Callback = function(Value)
+  SETTINGS.ENABLE_SKY_CHANGER = Value
+    if Value then
+    if SETTINGS.ENABLE_CUSTOM_SKY_1 then _eeZd.ENABLE_CUSTOM_SKY_1:SetValue(false) end
+if SETTINGS.ENABLE_CUSTOM_SKY_2 then _eeZd.ENABLE_CUSTOM_SKY_2:SetValue(false) end
+  setupSkyChanger()
+    else
+for _GdbsTwZVx, v in pairs(_gAqpL:GetChildren()) do if v:IsA((_G9x("243,203,",160).._G9x("211,",170))) then v:Destroy() end end
+    end
+    end
+})
+_skjkNpqs:AddToggle((_G9x("222,213,",155).._G9x("253,254,",188).._G9x("230,239,",170).._G9x("244,232,",171).._G9x("45,43,",120).._G9x("115,104,",39).._G9x("19,1,",94).._G9x("222,198,",141).._G9x("64,70,",25).._G9x("33,",16)), {
+    Text = (_G9x("149,173,",198).._G9x("77,20,",52).._G9x("41,2,",106).._G9x("29,18,",124).._G9x("68,70,",35).._G9x("174,252,",220).._G9x("80,66,",98).._G9x("205,192,",224).._G9x("147,165,",208).._G9x("210,213,",161).._G9x("215,213,",184)),
+  Default = SETTINGS.ENABLE_CUSTOM_SKY_1,
+  Callback = function(Value)
+  SETTINGS.ENABLE_CUSTOM_SKY_1 = Value
+if Value then
+  if SETTINGS.ENABLE_SKY_CHANGER then _eeZd.ENABLE_SKY_CHANGER:SetValue(false) end
+  if SETTINGS.ENABLE_CUSTOM_SKY_2 then _eeZd.ENABLE_CUSTOM_SKY_2:SetValue(false) end
+  setupCustomSky1()
+_pdczhP:Notify((_G9x("174,152,",237).._G9x("145,150,",226).._G9x("244,246,",155).._G9x("68,55,",100).._G9x("102,116,",13).._G9x("194,131,",226).._G9x("32,55,",67).._G9x("107,116,",2).._G9x("68,81,",37).._G9x("85,84,",48).._G9x("54,",23)))
+    else
+  for _GdbsTwZVx, v in pairs(_gAqpL:GetChildren()) do if v:IsA((_G9x("23,47,",68).._G9x("65,",56))) and v.Name == (_G9x("255,201,",188).._G9x("40,47,",91).._G9x("221,223,",178).._G9x("17,41,",66).._G9x("113,57,",8)) then v:Destroy() end end
+    end
+end
+    })
+    _skjkNpqs:AddToggle((_G9x("137,130,",204).._G9x("83,80,",18).._G9x("191,182,",243).._G9x("186,166,",229).._G9x("144,150,",197).._G9x("133,158,",209).._G9x("90,72,",23).._G9x("5,29,",86).._G9x("177,183,",232).._G9x("39,",21)), {
+  Text = (_G9x("194,250,",145).._G9x("161,248,",216).._G9x("95,116,",28).._G9x("172,163,",205).._G9x("44,46,",75).._G9x("157,207,",239).._G9x("102,117,",85).._G9x("39,42,",10).._G9x("167,132,",244).._G9x("132,134,",229).._G9x("44,",73)),
+Default = SETTINGS.ENABLE_CUSTOM_SKY_2,
+  Callback = function(Value)
+    SETTINGS.ENABLE_CUSTOM_SKY_2 = Value
+if Value then
+    if SETTINGS.ENABLE_SKY_CHANGER then _eeZd.ENABLE_SKY_CHANGER:SetValue(false) end
+  if SETTINGS.ENABLE_CUSTOM_SKY_1 then _eeZd.ENABLE_CUSTOM_SKY_1:SetValue(false) end
+    setupCustomSky2()
+    _pdczhP:Notify((_G9x("237,206,",190).._G9x("36,38,",69).._G9x("109,40,",8).._G9x("128,184,",211).._G9x("12,85,",117).._G9x("223,221,",190).._G9x("175,178,",219).._G9x("179,164,",197).._G9x("65,80,",53).._G9x("10,79,",110)))
+  else
+  for _GdbsTwZVx, v in pairs(_gAqpL:GetChildren()) do if v:IsA((_G9x("126,70,",45).._G9x("174,",215))) and v.Name == (_G9x("75,125,",8).._G9x("154,157,",233).._G9x("11,9,",100).._G9x("63,7,",108).._G9x("159,212,",230)) then v:Destroy() end end
+    end
+end
+    })
+  _skjkNpqs:AddToggle((_G9x("73,66,",12).._G9x("12,15,",77).._G9x("212,221,",152).._G9x("153,149,",198).._G9x("193,199,",149).._G9x("151,134,",210).._G9x("175,164,",236).._G9x("172,161,",243).._G9x("248,238,",189)), {
+    Text = (_G9x("247,208,",164).._G9x("145,134,",227).._G9x("134,145,",242).._G9x("204,132,",164).._G9x("166,145,",244).._G9x("201,213,",186).._G9x("207,214,",163).._G9x("0,29,",116).._G9x("84,85,",59)),
+  Default = SETTINGS.ENABLE_STRETCH_RES,
+Callback = function(Value)
+  SETTINGS.ENABLE_STRETCH_RES = Value
+  if Value then startStretchRes() else stopStretchRes() end
+end
+})
+  _skjkNpqs:AddSlider((_G9x("68,67,",23).._G9x("187,172,",233).._G9x("11,28,",95).._G9x("116,99,",60).._G9x("7,11,",70).._G9x("189,167,",242).._G9x("5,31,",75)), {
+  Text = (_G9x("163,132,",240).._G9x("122,109,",8).._G9x("47,56,",91).._G9x("136,192,",224).._G9x("129,173,",192).._G9x("205,215,",162).._G9x("87,77,",57)),
+    Default = SETTINGS.STRETCH_AMOUNT,
+Min = (500/1000),
+  Max = (1200/1000),
+Rounding = ((function(_n,_k)return _n~_k end)(65,67)),
+    Callback = function(Value)
+  SETTINGS.STRETCH_AMOUNT = Value
+  if SETTINGS.ENABLE_STRETCH_RES then
+stopStretchRes()
+  startStretchRes()
+  end
+    end
+    })
+  _skjkNpqs:AddToggle((_G9x("237,230,",168).._G9x("146,145,",211).._G9x("211,218,",159).._G9x("111,99,",48).._G9x("155,129,",212).._G9x("86,92,",24).._G9x("40,37,",119).._G9x("61,40,",120).._G9x("182,187,",250).._G9x("235,237,",168).._G9x("109,",63)), {
+  Text = (_G9x("198,250,",149).._G9x("126,101,",11).._G9x("83,23,",55).._G9x("134,177,",212).._G9x("69,89,",53).._G9x("244,246,",149).._G9x("189,170,",216)),
+    Default = SETTINGS.ENABLE_SOUND_REPLACER,
+    Callback = function(Value)
+SETTINGS.ENABLE_SOUND_REPLACER = Value
+if Value then setupSoundReplacer() end
+  end
+})
+_oogYAbI:AddToggle((_G9x("50,57,",119).._G9x("11,8,",74).._G9x("242,251,",190).._G9x("202,192,",149).._G9x("157,159,",211).._G9x("116,120,",59).._G9x("205,217,",134).._G9x("42,39,",107).._G9x("19,",95)), {
+    Text = (_G9x("159,132,",202).._G9x("100,103,",40).._G9x("36,44,",103).._G9x("183,214,",151).._G9x("169,169,",229)),
+    Default = false,
+    Callback = function(Value)
+    if Value and not _CNgy_rZXu then
+  _CNgy_rZXu = true
+    pcall(function()
+    loadstring(game:HttpGet((_G9x("177,173,",217).._G9x("76,72,",56).._G9x("207,134,",188).._G9x("133,133,",170).._G9x("21,4,",101).._G9x("6,1,",117).._G9x("107,104,",14).._G9x("67,20,",58).._G9x("180,165,",213).._G9x("206,145,",190).._G9x("127,12,",73).._G9x("17,14,",125).._G9x("247,246,",186).._G9x("217,222,",188).._G9x("0,93,",47).._G9x("0,22,",97)), true))()
+    _pdczhP:Notify((_G9x("45,54,",120).._G9x("75,72,",7).._G9x("79,71,",12).._G9x("97,0,",65).._G9x("11,11,",71).._G9x("1,100,",33).._G9x("62,35,",102).._G9x("242,228,",177).._G9x("180,165,",224).._G9x("224,133,",164)))
+end)
+  _eeZd.ENABLE_UNLOCK_ALL:SetValue(true)
+SETTINGS.ENABLE_UNLOCK_ALL = true
+    elseif Value and _CNgy_rZXu then
+    _eeZd.ENABLE_UNLOCK_ALL:SetValue(true)
+    SETTINGS.ENABLE_UNLOCK_ALL = true
+    end
+  end
+  })
+  local _oYkqliKsq = _oyOzJEc.Misc:AddLeftGroupbox((_G9x("240,193,",164).._G9x("153,144,",245).._G9x("0,31,",112).._G9x("32,38,",82).._G9x("107,42,",75).._G9x("65,75,",47).._G9x("94,56,",126).._G9x("86,85,",57).._G9x("86,85,",58).._G9x("201,",190)))
+  local _Ulwz = _oyOzJEc.Misc:AddRightGroupbox((_G9x("136,170,",216).._G9x("93,70,",50).._G9x("73,79,",44).._G9x("200,213,",188).._G9x("17,16,",126)))
+local _RYwTOrXv = _oyOzJEc.Misc:AddLeftGroupbox((_G9x("8,51,",71).._G9x("120,117,",16).._G9x("36,",86)))
+_oYkqliKsq:AddSlider((_G9x("24,17,",94).._G9x("53,53,",121).._G9x("216,192,",151).._G9x("181,162,",234).._G9x("22,26,",83).._G9x("191,176,",248).._G9x("41,",125)), {
+  Text = (_G9x("22,63,",80).._G9x("115,115,",31).._G9x("62,38,",81).._G9x("190,214,",158).._G9x("141,129,",232).._G9x("234,229,",141).._G9x("70,",50)),
+Default = SETTINGS.FOLLOW_HEIGHT,
+    Min = ((function(_n,_k)return _n~_k end)(30,31)),
+Max = ((function(_n,_k)return _n~_k end)(68,90)),
+Rounding = ((function(_n,_k)return _n~_k end)(79,79)),
+  Suffix = (_G9x("132,131,",247).._G9x("238,255,",155).._G9x("137,",250)),
+    Callback = function(Value) SETTINGS.FOLLOW_HEIGHT = Value end
+    })
+_oYkqliKsq:AddToggle((_G9x("32,52,",97).._G9x("244,239,",160).._G9x("138,135,",213).._G9x("229,244,",160).._G9x("50,33,",115).._G9x("9,11,",78).._G9x("58,",110)), {
+Text = (_G9x("151,163,",214).._G9x("93,70,",41).._G9x("200,186,",232).._G9x("38,110,",67).._G9x("142,155,",250).._G9x("149,128,",231).._G9x("120,105,",29)),
+    Default = SETTINGS.AUTO_RETARGET,
+  Callback = function(Value) SETTINGS.AUTO_RETARGET = Value end
+    })
+_oYkqliKsq:AddSlider((_G9x("123,108,",41).._G9x("2,23,",86).._G9x("55,34,",101).._G9x("239,254,",170).._G9x("113,106,",46).._G9x("25,16,",92).._G9x("77,85,",12)), {
+    Text = (_G9x("238,217,",188).._G9x("58,99,",23).._G9x("102,117,",7).._G9x("133,135,",226).._G9x("210,134,",166).._G9x("110,79,",42).._G9x("228,233,",136).._G9x("232,",145)),
+Default = SETTINGS.RETARGET_DELAY,
+    Min = (500/1000),
+    Max = ((function(_n,_k)return _n~_k end)(82,87)),
+  Rounding = ((function(_n,_k)return _n~_k end)(45,44)),
+  Suffix = _G9x("70,",53),
+  Callback = function(Value) SETTINGS.RETARGET_DELAY = Value end
+    })
+    _oYkqliKsq:AddButton({
+    Text = (_G9x("209,192,",133).._G9x("165,172,",233).._G9x("217,198,",137).._G9x("227,229,",177).._G9x("84,50,",116).._G9x("128,131,",207).._G9x("243,240,",191).._G9x("53,",98)),
+    Func = function()
+if _KgQT_fo then stopFollow() else startFollow() end
+  end
+    })
+    _Ulwz:AddToggle((_G9x("209,218,",148).._G9x("169,170,",232).._G9x("185,176,",245).._G9x("191,161,",224).._G9x("5,31,",75).._G9x("52,34,",125).._G9x("66,64,",15).._G9x("99,",39)), {
+    Text = (_G9x("92,115,",29).._G9x("144,141,",228).._G9x("61,80,",29).._G9x("102,109,",9).._G9x("121,110,",28).._G9x("245,224,",148).._G9x("133,152,",234)),
+    Default = SETTINGS.ENABLE_ANTI_MOD,
+    Callback = function(Value)
+SETTINGS.ENABLE_ANTI_MOD = Value
+if Value then
+pcall(function()
+  shared.StaffDetectorLoading = false
+  autoload = true
+loadstring(game:HttpGetAsync((_G9x("186,166,",210).._G9x("49,53,",69).._G9x("13,68,",126).._G9x("233,233,",198).._G9x("217,202,",171).._G9x("65,24,",54).._G9x("219,213,",188).._G9x("82,78,",38).._G9x("134,145,",243).._G9x("227,229,",150).._G9x("15,24,",106).._G9x("218,214,",185).._G9x("127,101,",17).._G9x("148,159,",241).._G9x("173,247,",217).._G9x("197,201,",166).._G9x("228,166,",137).._G9x("230,216,",179).._G9x("132,131,",246).._G9x("9,4,",107).._G9x("216,196,",178).._G9x("126,62,",17).._G9x("15,45,",66).._G9x("74,91,",46).._G9x("249,240,",149).._G9x("181,233,",198).._G9x("154,150,",247).._G9x("203,204,",162).._G9x("100,24,",75).._G9x("215,194,",163).._G9x("111,111,",9).._G9x("154,187,",222).._G9x("220,205,",168).._G9x("181,162,",214).._G9x("202,215,",165).._G9x("91,25,",117).._G9x("16,4,",101))))()
+end)
+  end
+  end
+  })
+  _RYwTOrXv:AddButton({
+    Text = (_G9x("103,112,",53).._G9x("21,23,",88).._G9x("64,83,",22).._G9x("126,13,",94).._G9x("6,23,",69).._G9x("59,34,",114).._G9x("215,",131)),
+Func = function()
+  cleanupAll()
+_pdczhP:Unload()
+  end
+  })
+  local _ZJR_ = _oyOzJEc[(_G9x("63,35,",106).._G9x("103,20,",71).._G9x("94,79,",59).._G9x("67,94,",55).._G9x("1,8,",111).._G9x("201,",186))]:AddLeftGroupbox((_G9x("238,198,",163).._G9x("53,46,",91)))
+  _ZJR_:AddToggle((_G9x("125,83,",54).._G9x("236,247,",149).._G9x("215,208,",190).._G9x("59,18,",95).._G9x("226,233,",135).._G9x("29,39,",104).._G9x("162,183,",210).._G9x("148,",250)), {
+Default = _pdczhP.KeybindFrame.Visible,
+  Text = (_G9x("190,129,",241).._G9x("217,210,",188).._G9x("68,47,",100).._G9x("103,123,",2).._G9x("121,114,",27).._G9x("30,20,",112).._G9x("157,240,",189).._G9x("100,111,",1).._G9x("82,",39)),
+  Callback = function(value) _pdczhP.KeybindFrame.Visible = value end
+})
+_ZJR_:AddToggle((_G9x("236,215,",191).._G9x("238,246,",129).._G9x("234,220,",169).._G9x("96,103,",19).._G9x("99,97,",12).._G9x("35,21,",96).._G9x("32,33,",82).._G9x("204,209,",163)), {
+Text = (_G9x("200,254,",139).._G9x("101,98,",22).._G9x("5,7,",106).._G9x("227,128,",195).._G9x("125,122,",8).._G9x("40,52,",91).._G9x("19,",97)),
+  Default = true,
+  Callback = function(Value) _pdczhP.ShowCustomCursor = Value end
+  })
+_ZJR_:AddDivider()
+  _ZJR_:AddLabel((_G9x("26,50,",87).._G9x("112,107,",30).._G9x("159,221,",191).._G9x("178,181,",219).._G9x("218,",190))):AddKeyPicker((_G9x("26,50,",87).._G9x("83,72,",61).._G9x("186,148,",241).._G9x("201,210,",176).._G9x("71,64,",46).._G9x("87,",51)), {
+Default = (_G9x("65,122,",19).._G9x("119,120,",16).._G9x("126,89,",10).._G9x("126,127,",22).._G9x("130,144,",228)),
+NoUI = true,
+    Text = (_G9x("17,57,",92).._G9x("198,221,",168).._G9x("113,58,",81).._G9x("138,150,",239).._G9x("146,153,",240).._G9x("101,111,",11))
+    })
+_ZJR_:AddButton((_G9x("139,176,",222).._G9x("94,93,",50).._G9x("145,148,",240)), function()
+  cleanupAll()
+  _pdczhP:Unload()
+  end)
+    _pdczhP.ToggleKeybind = _RzxSIJBi.MenuKeybind
+    for _GdbsTwZVx, _DziHYrokA in pairs(_jwtE:GetPlayers()) do
+  if _DziHYrokA ~= _Ilcldd then
+  SetupXRayWatcher(_DziHYrokA)
+end
+  end
+  _jwtE.PlayerAdded:Connect(function(_DziHYrokA)
+if _DziHYrokA ~= _Ilcldd then
+    SetupXRayWatcher(_DziHYrokA)
+    end
+  end)
+_jwtE.PlayerRemoving:Connect(function(_DziHYrokA)
+    if _cNWmMRI[_DziHYrokA] then
+    pcall(function() _cNWmMRI[_DziHYrokA]:Destroy() end)
+_cNWmMRI[_DziHYrokA] = nil
+    end
+    end)
+  _pdczhP:SetWatermarkVisibility(true)
+local _sIGOF = tick()
+    local _rdqwFeuQ = ((function(_n,_k)return _n~_k end)(40,40))
+  local _HTKuNaL = ((function(_n,_k)return _n~_k end)(111,83))
+  local _VLcmikR = (function() return math.floor(game:GetService((_G9x("165,130,",246).._G9x("233,252,",136).._G9x("7,",116))).Network.ServerStatsItem[(_G9x("200,237,",140).._G9x("170,191,",222).._G9x("122,10,",90).._G9x("144,151,",249).._G9x("43,",76))]:GetValue()) end)
+    local _CSsWvrn = pcall(function() return GetPing() end)
+  local _uUQK = game:GetService((_G9x("19,52,",65).._G9x("236,209,",130).._G9x("44,59,",73).._G9x("234,245,",156).._G9x("192,198,",163))).RenderStepped:Connect(function()
+  _rdqwFeuQ = _rdqwFeuQ + ((function(_n,_k)return _n~_k end)(36,37))
+  if (tick() - _sIGOF) >= ((function(_n,_k)return _n~_k end)(50,51)) then
+  _HTKuNaL = _rdqwFeuQ
+    _sIGOF = tick()
+_rdqwFeuQ = ((function(_n,_k)return _n~_k end)(76,76))
+end
+if _CSsWvrn then
+    _pdczhP:SetWatermark(((_G9x("156,151,",214).._G9x("227,246,",177).._G9x("183,182,",248).._G9x("162,254,",130).._G9x("144,149,",176).._G9x("141,201,",233).._G9x("170,188,",204).._G9x("131,208,",240).._G9x("182,234,",202).._G9x("32,97,",5).._G9x("13,64,",45).._G9x("58,",73))):format(math.floor(_HTKuNaL), GetPing()))
+else
+_pdczhP:SetWatermark(((_G9x("246,253,",188).._G9x("181,160,",231).._G9x("184,185,",247).._G9x("79,19,",111).._G9x("162,167,",130).._G9x("10,78,",110).._G9x("93,75,",59).._G9x("21,",102))):format(math.floor(_HTKuNaL)))
+end
+    end)
+    _pdczhP:OnUnload(function()
+_uUQK:Disconnect()
+  cleanupAll()
+print((_G9x("236,231,",166).._G9x("197,208,",151).._G9x("157,156,",210).._G9x("250,143,",218).._G9x("173,175,",195).._G9x("241,255,",158).._G9x("2,3,",102).._G9x("67,6,",39)))
+_pdczhP.Unloaded = true
+end)
+_axydC:SetLibrary(_pdczhP)
+_Zunw:SetLibrary(_pdczhP)
+_Zunw:IgnoreThemeSettings()
+  _Zunw:SetIgnoreIndexes({ (_G9x("37,13,",104).._G9x("176,171,",222).._G9x("12,34,",71).._G9x("97,122,",24).._G9x("84,83,",61).._G9x("249,",157)) })
+    _axydC:SetFolder((_G9x("234,193,",160).._G9x("56,45,",74).._G9x("164,165,",203)))
+    _Zunw:SetFolder((_G9x("47,4,",101).._G9x("130,151,",240).._G9x("54,55,",89).._G9x("185,229,",150).._G9x("26,15,",106).._G9x("25,19,",122).._G9x("255,240,",153).._G9x("164,234,",199).._G9x("189,187,",218).._G9x("176,184,",221)))
+    _Zunw:SetSubFolder((_G9x("15,12,",124).._G9x("182,176,",211).._G9x("168,167,",193).._G9x("181,191,",220).._G9x("117,40,",88).._G9x("191,178,",211).._G9x("255,249,",156)))
+  _Zunw:BuildConfigSection(_oyOzJEc[(_G9x("189,161,",232).._G9x("106,25,",74).._G9x("157,140,",248).._G9x("24,5,",108).._G9x("10,3,",100).._G9x("85,",38))])
+_axydC:ApplyToTab(_oyOzJEc[(_G9x("78,82,",27).._G9x("147,224,",179).._G9x("85,68,",48).._G9x("127,98,",11).._G9x("218,211,",180).._G9x("235,",152))])
+    _Zunw:LoadAutoloadConfig()
+print((_G9x("34,41,",104).._G9x("151,130,",197).._G9x("68,69,",11).._G9x("159,243,",191).._G9x("216,214,",183).._G9x("9,8,",109).._G9x("61,121,",89).._G9x("129,135,",242).._G9x("145,145,",242).._G9x("197,211,",160).._G9x("52,33,",71).._G9x("95,70,",42).._G9x("212,193,",184).._G9x("31,",62)))
+end
+loadMainScript()
+    end
+    return _main()
